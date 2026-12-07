@@ -70,6 +70,7 @@
   /* text style */
   --font-default:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif; /* font/family/default */
   --font-number:'SUIT','Pretendard',-apple-system,sans-serif; /* font/family/number */
+  --cyan-700:#00bdde; /* color/cyan/700 (Figma comp.활동미션 변수) */
   --violet-200:#f3f0fe; --violet-600:#8467f5; --violet-700:#6541f2; --purple-200:#fbf2ff; --purple-800:#a247cc;   /* color/violet·purple (LABS3.0 Figma AI생성버튼 85699:289711) */
   --ls-tight:-.5px; --ls-tighter:-.7px;
   --ts-h24b:700 24px/1.4 var(--font-default);
@@ -410,6 +411,24 @@ html[data-rail="1"] .lnb .mn{ width:calc(var(--sp-24) + var(--sp-4)); height:var
 .secs{ display:flex; flex-direction:column; gap:var(--sp-16); }
 .sk-note{ font:var(--ts-b12r); color:var(--text-60); }
 .dtbl{ width:100%; border-collapse:collapse; font:var(--ts-b14r); } .dtbl th,.dtbl td{ padding:var(--sp-4) var(--sp-6); border-bottom:var(--bw-1) solid var(--line-layout); text-align:left; } .dtbl th{ color:var(--text-60); font:var(--ts-b14m); }
+.mcv{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:var(--sp-8); align-items:stretch; } .mcc{ background:var(--bg-surface); border-radius:var(--radius-lg); box-shadow:var(--shadow-xs); padding:var(--sp-10); display:flex; flex-direction:column; gap:var(--sp-6); min-width:0; } .mcc.span3{ grid-column:1 / -1; } .mcc.span2{ grid-column:span 2; } .mcmid{ display:flex; flex-direction:column; gap:var(--sp-8); min-width:0; } .mcmid > .mcc:last-child{ flex:1 1 auto; }
+.mc-h{ display:flex; align-items:center; justify-content:space-between; gap:var(--sp-4); } .mc-h h2{ font:var(--ts-b16b); display:flex; align-items:center; gap:var(--sp-2); } .mc-lk{ cursor:pointer; } .mc-lk:hover,.mc-lk:focus-visible{ text-decoration:underline; text-underline-offset:var(--sp-1); } .mc-lk{ display:inline-flex; align-items:center; gap:var(--sp-2); font:var(--ts-b16b); color:var(--text-100); }
+.mc-tabs{ display:inline-flex; align-self:flex-start; border:var(--bw-1) solid var(--line-outline); border-radius:var(--radius-sm); overflow:hidden; } .mc-tabs button{ height:var(--btn-32); padding:0 var(--sp-6); font:var(--ts-b12m); color:var(--text-60); } .mc-tabs button.on{ background:var(--btn-neutral); color:var(--static-white); }
+.mc-jr{ list-style:none; display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:var(--sp-6); } .mc-jr li{ display:flex; flex-direction:column; gap:var(--sp-3); min-width:0; } .mc-jr b{ font:var(--ts-b12m); } .mc-tg{ display:flex; gap:var(--sp-2); }
+.mc-th{ position:relative; aspect-ratio:16/9; border-radius:var(--radius-sm); overflow:hidden; background:var(--bg-alt); flex:0 0 auto; } .mc-th img{ width:100%; height:100%; object-fit:cover; display:block; }
+.mc-tot{ display:flex; align-items:baseline; justify-content:flex-end; gap:var(--sp-4); } .mc-tot small{ font:var(--ts-b14r); color:var(--text-60); } .mc-tot b{ font:var(--ts-h24b); }
+.mc-chw{ flex:1 1 auto; display:flex; flex-direction:column; min-height:calc(var(--sp-50) * 1.6); } .mc-ch{ width:100%; flex:1 1 auto; min-height:0; display:block; } .mc-ch line,.mc-ch polyline{ vector-effect:non-scaling-stroke; } .mc-xl{ position:relative; height:var(--sp-12); margin-top:var(--sp-3); } .mc-xl span{ position:absolute; top:0; transform:translateX(-50%); font:var(--ts-b14r); color:var(--text-60); white-space:nowrap; } .mc-ch polygon{ fill:var(--brand-primary); opacity:.36; } .mc-ch polyline{ fill:none; stroke:var(--brand-primary); stroke-width:2; stroke-linejoin:round; } .mc-ch line{ stroke:var(--line-outline); opacity:.6; stroke-width:.6; } .mc-more{ display:inline-flex; color:var(--text-60); } .mc-ch text{ font:var(--ts-b12r); fill:var(--text-60); text-anchor:middle; }
+.mcgx{ position:absolute !important; inset:0; width:100% !important; height:100% !important; aspect-ratio:auto !important; max-height:none !important; border:0 !important; border-radius:inherit !important; } .mcc.mcsg{ padding:0; gap:0; position:relative; overflow:hidden; background:none; min-height:calc(var(--sp-50) * 2.6); } .mcsg .mc-h{ position:absolute; left:var(--sp-10); top:var(--sp-10); z-index:2; } .mcsg .mc-lk{ color:var(--static-white); } .mcsg .mc-h .i{ color:var(--static-white); } .mcgx .gxs .nd .lb text{ font-size:11px; }
+.mc-wk{ display:grid; grid-template-columns:repeat(7,1fr); gap:var(--sp-2); text-align:center; } .mc-wk > div{ display:flex; flex-direction:column; align-items:center; gap:var(--sp-2); padding:var(--sp-2) 0; border-radius:var(--radius-full); } .mc-wk small{ font:var(--ts-b12r); color:var(--text-60); } .mc-wk b{ font:var(--ts-b14m); width:var(--sp-12); height:var(--sp-12); display:grid; place-items:center; border-radius:var(--radius-full); } .mc-wk .on b{ background:var(--btn-neutral); color:var(--static-white); }
+.mc-ev{ list-style:none; display:flex; flex-direction:column; gap:var(--sp-3); } .mc-ev li{ display:flex; align-items:center; gap:var(--sp-3); background:var(--bg-alt); border-radius:var(--radius-sm); padding:var(--sp-4) var(--sp-6); font:var(--ts-b12r); }
+.mcms{ background:color-mix(in srgb,var(--cyan-700) 10%,var(--bg-surface)); gap:var(--sp-6); min-height:calc(var(--sp-50) * 2.62); } .mcms-b{ display:flex; align-items:center; gap:var(--sp-8); flex:1; } .mcms-av{ position:relative; flex:none; width:calc(var(--sp-50) * 1.2); height:calc(var(--sp-50) * 1.2); border-radius:var(--radius-full); background:color-mix(in srgb,var(--cyan-700) 18%,var(--bg-surface)); } .mcms-av img{ width:100%; height:100%; object-fit:cover; border-radius:inherit; display:block; } .mcms-rf{ position:absolute; right:0; bottom:var(--sp-2); width:var(--sp-16); height:var(--sp-16); border-radius:var(--radius-full); background:var(--bg-surface); border:var(--bw-1) solid var(--line-outline); display:grid; place-items:center; color:var(--text-60); box-shadow:var(--shadow-xs); }
+.mcms-r{ flex:1; min-width:0; display:flex; flex-direction:column; gap:var(--sp-3); } .mcms-lv{ display:flex; align-items:center; gap:var(--sp-3); align-self:flex-start; padding:var(--sp-1) var(--sp-5); border-radius:var(--radius-full); background:color-mix(in srgb,var(--cyan-700) 12%,var(--bg-surface)); } .mcms-nm{ font:var(--ts-b14b); color:var(--cyan-700); } .mcms-bd{ font:var(--ts-b12b); color:var(--static-white); background:var(--cyan-700); border-radius:var(--radius-full); padding:0 var(--sp-3); }
+.mcms-xp{ display:flex; justify-content:space-between; align-items:baseline; } .mcms-xp b{ font:var(--ts-n16b); } .mcms-xp span{ font:var(--ts-b12r); } .mcms-x1{ color:var(--cyan-700); } .mcms-x2{ color:var(--text-45); } .mcms-tr{ height:var(--sp-4); border-radius:var(--radius-full); background:color-mix(in srgb,var(--cyan-700) 18%,var(--bg-surface)); overflow:hidden; } .mcms-tr i{ display:block; height:100%; border-radius:inherit; background:var(--cyan-700); } .mcms-nx{ font:var(--ts-b12r); color:var(--text-60); text-align:right; } .mcms-nx b{ font:var(--ts-b12b); color:var(--text-80); }
+.mcai{ background:linear-gradient(to bottom,var(--violet-200),var(--purple-200)); border:var(--bw-1) solid var(--violet-600); } .mcai .i{ color:var(--violet-700); fill:currentColor; stroke:none; width:var(--icon-16); height:var(--icon-16); } .mc-sub{ display:flex; align-items:center; gap:var(--sp-3); font:var(--ts-b12r); color:var(--text-80); }
+.mc-list{ list-style:none; display:flex; flex-direction:column; gap:var(--sp-4); } .mcai .mc-list{ flex:1 1 auto; } .mcai .mc-list > li{ flex:1 1 0; } .mc-it{ display:flex; gap:var(--sp-6); align-items:center; background:var(--bg-surface); border-radius:var(--radius-md); padding:var(--sp-3); } .mc-it .mc-th{ width:calc(var(--sp-50) * 1.2); } .mc-it > div{ display:flex; flex-direction:column; gap:var(--sp-2); min-width:0; } .mc-it b{ font:var(--ts-b12m); } .mc-it .muted{ font:var(--ts-b12r); }
+.mc-ch2{ list-style:none; display:flex; flex-direction:column; gap:var(--sp-8); } .mc-ch2 li{ display:flex; align-items:center; gap:var(--sp-6); } .mc-ch2 li > div{ flex:1; min-width:0; display:flex; flex-direction:column; gap:var(--sp-1); } .mc-ch2 small{ font:var(--ts-b12r); color:var(--text-60); } .mc-ch2 b{ font:var(--ts-b14m); } .mc-ch2 .muted{ font:var(--ts-b12r); } .mc-av{ width:var(--sp-20); height:var(--sp-20); border-radius:var(--radius-full); background:var(--bg-alt); border:var(--bw-1) solid var(--line-outline); flex:0 0 auto; }
+.mc-seg{ display:grid; grid-template-columns:1fr 1fr; border-radius:var(--radius-sm); overflow:hidden; background:var(--bg-alt); } .mc-seg button{ display:flex; align-items:center; justify-content:center; height:var(--btn-32); font:var(--ts-b12m); color:var(--text-60); } .mc-seg button.on{ background:var(--btn-neutral); color:var(--static-white); }
+html[data-tier="xs"] .mcv,html[data-tier="sm"] .mcv{ grid-template-columns:1fr; } html[data-tier="xs"] .mcc.span2,html[data-tier="sm"] .mcc.span2{ grid-column:1 / -1; } html[data-tier="xs"] .mcc.mcsg,html[data-tier="sm"] .mcc.mcsg{ min-height:calc(var(--sp-50) * 2.6); } html[data-tier="md"] .mcv{ grid-template-columns:repeat(2,minmax(0,1fr)); } html[data-tier="xs"] .mc-jr,html[data-tier="sm"] .mc-jr{ grid-template-columns:repeat(2,minmax(0,1fr)); } html[data-tier="md"] .mc-jr{ grid-template-columns:repeat(3,minmax(0,1fr)); }
 .lrow{ display:flex; gap:var(--sp-8); align-items:flex-start; padding:var(--sp-8); border:var(--bw-1) solid var(--line-outline); border-radius:var(--radius-md); } .lrow .th{ width:calc(var(--sp-50) * 2); flex:0 0 auto; } .lrow .lb{ display:flex; flex-direction:column; gap:var(--sp-3); min-width:0; flex:1 1 auto; } .lrow .lb b{ font:var(--ts-b14b); }
 .gain{ display:flex; gap:var(--sp-4); align-items:center; flex-wrap:wrap; padding:var(--sp-6) var(--sp-8); background:var(--bg-alt); border-radius:var(--radius-sm); position:relative; } .gain > b{ font:var(--ts-b12b); color:var(--text-80); }
 .bar{ height:var(--sp-2); background:var(--role-pressed); border-radius:var(--radius-full); overflow:hidden; } .bar i{ display:block; height:100%; width:var(--p); background:var(--selected-fill); border-radius:var(--radius-full); }
@@ -481,9 +500,27 @@ html[data-tier="xs"] .lnb{ position:fixed; left:0; top:var(--gnb-h); bottom:0; h
 .etabs{ margin:0 0 var(--sp-8); }
 .coadd{ display:flex; gap:var(--sp-6); align-items:flex-end; flex-wrap:wrap; } .coadd .fld{ display:flex; flex-direction:column; gap:var(--sp-2); width:calc(var(--sp-50) * 2); } .coadd .fld.grow{ flex:1 1 calc(var(--sp-50) * 3); width:auto; } .coadd label{ font:var(--ts-b12m); color:var(--text-60); }
 .cosum{ display:flex; gap:var(--sp-8); } .cosum > div{ flex:1 1 0; background:var(--bg-alt); border-radius:var(--radius-md); padding:var(--sp-8); display:flex; flex-direction:column; gap:var(--sp-1); } .cosum small{ font:var(--ts-b12r); color:var(--text-60); } .cosum b{ font:var(--ts-b18b); }
+.cogx{ --co-h:max(calc(100vh - var(--banner-h) - var(--gnb-h) - var(--sp-50) * 3 - var(--sp-12) * 2), calc(var(--sp-50) * 5)); } .cogx .fdark{ border-radius:var(--radius-lg); } .cogx .fdark .fsec.dk{ padding:var(--sp-4); } .cogx .gxrow{ grid-template-columns:minmax(0,1fr) calc(var(--sp-50) * 3.5); } .cogx .gxwrap .gxm,.cogx .gxpn{ height:var(--co-h); } .cogx .gxpn{ display:flex; flex-direction:column; } .cogx .cp{ flex:1 1 auto; } .cp .cmb.bot{ margin-top:auto; padding-top:var(--sp-6); position:sticky; bottom:0; background:var(--d-s1); padding-bottom:var(--sp-2); } .cp .cmb.bot .btn.outline{ flex:none; } .cp .cmb.bot .btn.primary{ flex:1 1 auto; }
+.gxo-a{ gap:var(--sp-2); }
+.cp-big1{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:var(--sp-3); } .cp-big1 li{ background:var(--d-s2); border-radius:var(--radius-md); padding:var(--sp-5) var(--sp-6); display:flex; align-items:center; justify-content:space-between; gap:var(--sp-4); } .cp-big1 li > div{ display:flex; flex-direction:column; gap:var(--sp-1); min-width:0; } .cp-big1 small{ font:var(--ts-b12m); color:var(--d-t2); } .cp-big1 b{ font:var(--ts-h24b); color:var(--d-t); } .cp-big1 span{ font:var(--ts-b12r); color:var(--d-t3); } .cp-big1 .btn{ flex:none; white-space:nowrap; } html[data-tier="xs"] .cp-big1 li{ flex-wrap:wrap; }
+.cmk{ display:flex; align-items:center; gap:var(--sp-3); padding:var(--sp-2) 0; font:var(--ts-b14r); color:var(--d-t); cursor:pointer; } .cmk input{ margin:0; flex:none; } .cmk-t{ flex:1; min-width:0; display:flex; flex-direction:column; } .cmk-t b{ font:var(--ts-b14r); } .cmk-t small{ font:var(--ts-b12r); color:var(--d-t2); } .av{ display:inline-block; width:var(--sp-12); height:var(--sp-12); border-radius:var(--radius-full); overflow:hidden; flex:none; } .av img{ display:block; width:100%; height:100%; object-fit:cover; object-position:center 30%; } .av.s{ width:var(--icon-20); height:var(--icon-20); margin-right:var(--sp-2); } .skc:has(.av){ display:inline-flex; align-items:center; } .cmk-th{ width:var(--sp-20); height:var(--sp-20); border-radius:var(--radius-xs); object-fit:cover; flex:none; } .cmk .btn{ flex:none; }
+.cp-zb{ flex-wrap:nowrap; } .cp .cp-zb .btn-ai,.cp-zb .btn{ height:var(--btn-32); padding:0 var(--sp-4); font:var(--ts-b12m); white-space:nowrap; flex:none; } .cp-zb .btn-ai .i{ width:var(--icon-16); height:var(--icon-16); }
+.cogx .cp-add{ min-height:0; } .cp-scr{ flex:1 1 auto; min-height:0; overflow-y:auto; display:flex; flex-direction:column; gap:var(--sp-6); } .cogx .gxpn:has(.cp-add){ overflow:hidden; }
+.cp-co{ min-height:100%; gap:var(--sp-4); } .cp-co .cp-big1{ gap:var(--sp-2); } .cp-co .cp-big1 b{ font:var(--ts-h20b); } .cp-big1{ flex:1 1 auto; display:grid !important; grid-template-rows:repeat(4,minmax(0,1fr)); } .cp-big1 li{ flex-direction:column !important; align-items:stretch !important; justify-content:flex-start !important; gap:var(--sp-1) !important; } .cp-big1 li{ padding:var(--sp-4) var(--sp-6) !important; } .cp-big1 li .btn{ width:100%; margin-top:auto; justify-content:center; height:var(--btn-28); padding:0 var(--sp-4); font:var(--ts-b12m); } .cp-big1 span{ overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.cogx .gxs .ge line{ stroke:var(--c); stroke-width:.8; opacity:.6; } .cogx .gxs .ge line.hot{ stroke:var(--c); stroke-width:1.2; opacity:1; } .cogx .gxs .nd.d-me .shp *{ fill:var(--btn-neutral); stroke:none; } @keyframes plsx{ 0%{ transform:scaleX(1.0); } 6.25%{ transform:scaleX(0.924); } 12.5%{ transform:scaleX(0.707); } 18.75%{ transform:scaleX(0.383); } 25%{ transform:scaleX(.05); } 31.25%{ transform:scaleX(-0.383); } 37.5%{ transform:scaleX(-0.707); } 43.75%{ transform:scaleX(-0.924); } 50%{ transform:scaleX(-1.0); } 56.25%{ transform:scaleX(-0.924); } 62.5%{ transform:scaleX(-0.707); } 68.75%{ transform:scaleX(-0.383); } 75%{ transform:scaleX(.05); } 81.25%{ transform:scaleX(0.383); } 87.5%{ transform:scaleX(0.707); } 93.75%{ transform:scaleX(0.924); } 100%{ transform:scaleX(1.0); } } .cogx .gxs{ --ring-tilt:-18deg; } .cogx .gxs .plb,.cogx .gxs .plf{ transform:rotate(var(--ring-tilt)); transform-origin:0 0; } @keyframes plfa{ 0%,49.9%{ opacity:1; } 50%,100%{ opacity:0; } } @keyframes plfb{ 0%,49.9%{ opacity:0; } 50%,100%{ opacity:1; } } .cogx .gxs .plrg{ transform-origin:0 0; } .cogx .gxs .plb .plrg{ opacity:0; } .cogx .gxs .plb .plrg,.cogx .gxs .plf .plrg{ animation:plsx 5s linear infinite; } .cogx .gxs .plf .plrf{ animation:plsx 5s linear infinite,plfa 5s linear infinite; } .cogx .gxs .plf .pllf{ animation:plsx 5s linear infinite,plfb 5s linear infinite; } .cogx .gxs .plb .plrb{ animation:plsx 5s linear infinite,plfb 5s linear infinite; } .cogx .gxs .plb .pllb{ animation:plsx 5s linear infinite,plfa 5s linear infinite; } @media (prefers-reduced-motion:reduce){ .cogx .gxs .plrg{ animation:none !important; } .cogx .gxs .plb .plrg{ opacity:0; } .cogx .gxs .plf .plrg{ opacity:1; } } .cogx .gxs .nd .lb{ transform:scale(var(--ik,1)); } .cogx .gxs .nd .lb text{ font:var(--ts-b12m); } .cogx .gxs .nd.fc .lb text{ font:var(--ts-b12b); } .cogx .gxs .nd.d-me .lb text{ font:var(--ts-b12m); } .cogx .gxs .nd.d-me.fc .lb text{ font:var(--ts-b12b); } .cogx .gxs .nd.d-me .pl{ transition:filter .15s; } .cogx .gxs .nd.d-me:hover .pl,.cogx .gxs .nd.d-me.fc .pl{ filter:brightness(1.25); } .cogx .gxm .cosky{ position:absolute; inset:0; width:100%; height:100%; }
+.cp-zone{ display:flex; flex-direction:column; gap:var(--sp-3); } .cp-zone h3{ margin:0; } .cp-zb{ display:flex; flex-wrap:wrap; gap:var(--sp-3); } .cmk-sc{ max-height:calc(var(--sp-50) * 2); overflow-y:auto; }
+.cp-big{ display:grid; grid-template-columns:1fr 1fr; gap:var(--sp-4); } .cp-big > div{ background:var(--d-s2); border-radius:var(--radius-md); padding:var(--sp-8) var(--sp-6); display:flex; flex-direction:column; gap:var(--sp-2); } .cp-big small{ font:var(--ts-b12m); color:var(--d-t2); } .cp-big b{ font:var(--ts-h24b); color:var(--d-t); } .cp-big span{ font:var(--ts-b12r); color:var(--d-t3); }
+.cp-sec{ display:flex; flex-direction:column; gap:var(--sp-4); } .cp-acts{ display:flex; flex-wrap:wrap; gap:var(--sp-3); } .cp-ct{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:var(--sp-2); } .cp-ct li{ background:var(--d-s2); border-radius:var(--radius-sm); padding:var(--sp-4) var(--sp-5); display:flex; flex-direction:column; gap:var(--sp-1); } .cp-ct li.new{ box-shadow:inset 0 0 0 1px var(--violet-600); } .cp-ct b{ font:var(--ts-b14m); color:var(--d-t); } .cp-ct small{ font:var(--ts-b12r); color:var(--d-t2); } .cp-lk{ display:flex; flex-wrap:wrap; gap:var(--sp-3); } .fdark select.inp{ appearance:auto; }
+.gxo-a{ left:16px; top:16px; } .gxo-ai{ left:calc(var(--sp-50) * 1.5 + var(--sp-8)); top:16px; } .vseg button[aria-disabled="true"]{ opacity:.45; cursor:default; }
+.cp{ display:flex; flex-direction:column; gap:var(--sp-6); color:var(--d-t); } .cp h2{ font:var(--ts-b16b); color:var(--d-t); margin:0; } .cp h3{ font:var(--ts-b12b); color:var(--d-t2); margin:0 0 var(--sp-3); } .cp p{ font:var(--ts-b14r); color:var(--d-t2); margin:0; line-height:1.55; }
+.cp-cards{ display:grid; grid-template-columns:1fr 1fr; gap:var(--sp-3); } .cp-cards > div{ background:var(--d-s2); border-radius:var(--radius-md); padding:var(--sp-5) var(--sp-6); display:flex; flex-direction:column; gap:var(--sp-1); } .cp-cards small{ font:var(--ts-b12r); color:var(--d-t2); } .cp-cards b{ font:var(--ts-b18b); color:var(--d-t); }
+.cp-rec{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:var(--sp-2); } .cp-rec button{ width:100%; text-align:left; background:var(--d-s2); border-radius:var(--radius-sm); padding:var(--sp-4) var(--sp-5); display:flex; flex-direction:column; gap:var(--sp-1); color:var(--d-t); font:var(--ts-b14m); } .cp-rec button:hover{ background:var(--d-s3); } .cp-rec small{ font:var(--ts-b12r); color:var(--d-t2); }
+.cp-dl{ display:grid; grid-template-columns:auto 1fr; gap:var(--sp-3) var(--sp-6); font:var(--ts-b14r); align-items:center; } .cp-dl dt{ color:var(--d-t2); } .cp-dl dd{ margin:0; display:flex; gap:var(--sp-3); align-items:center; flex-wrap:wrap; }
+.cp .fld{ display:flex; flex-direction:column; gap:var(--sp-2); } .cp .fld label{ font:var(--ts-b12m); color:var(--d-t2); } .cp .cmg{ display:flex; flex-direction:column; gap:var(--sp-5); } .cp .cmg h4{ font:var(--ts-b14b); margin-bottom:var(--sp-2); } .cp .cmb{ display:flex; gap:var(--sp-3); } .cp .btn-ai{ display:inline-flex; align-items:center; justify-content:center; gap:var(--sp-2); height:var(--btn-40); padding:0 var(--sp-8); border-radius:var(--radius-full); border:var(--bw-1) solid var(--violet-600); background:linear-gradient(to right,color-mix(in srgb,var(--violet-700) 38%,transparent),color-mix(in srgb,var(--purple-800) 38%,transparent)); font:var(--ts-b14m); white-space:nowrap; cursor:pointer; }
+html[data-tier="xs"] .gxo-ai,html[data-tier="sm"] .gxo-ai{ left:12px; top:56px; } html[data-tier="xs"] .gxo-a,html[data-tier="sm"] .gxo-a{ left:12px; top:12px; } html[data-tier="xs"] .cogx .gxrow,html[data-tier="sm"] .cogx .gxrow{ grid-template-columns:1fr; }
 .coprog{ height:var(--sp-2); background:var(--role-pressed); border-radius:var(--radius-full); overflow:hidden; } .coprog i{ display:block; height:100%; width:40%; background:var(--brand-primary); border-radius:inherit; animation:coslide 1.1s ease-in-out infinite; } @keyframes coslide{ from{ margin-left:-40%; } to{ margin-left:100%; } }
 .btn-ai{ display:inline-flex; align-items:center; justify-content:center; gap:var(--sp-2); height:var(--btn-40); padding:0 var(--sp-8); border-radius:var(--radius-full); border:var(--bw-1) solid var(--violet-600); background:linear-gradient(to right,var(--violet-200),var(--purple-200)); font:var(--ts-b14m); white-space:nowrap; cursor:pointer; }
-.btn-ai .i{ width:var(--icon-12); height:var(--icon-12); color:var(--violet-700); fill:currentColor; stroke:none; } .btn-ai span{ background:linear-gradient(to right,var(--violet-700),var(--purple-800)); -webkit-background-clip:text; background-clip:text; color:transparent; } .btn-ai:disabled{ opacity:.5; cursor:default; }
+.btn-ai .i{ width:var(--icon-12); height:var(--icon-12); color:var(--violet-200); fill:currentColor; stroke:none; } .btn-ai span{ background:linear-gradient(to right,var(--violet-200),var(--purple-200)); -webkit-background-clip:text; background-clip:text; color:transparent; } .btn-ai:disabled{ opacity:.5; cursor:default; } .btn-ai:hover:not(:disabled){ background:linear-gradient(to right,color-mix(in srgb,var(--violet-700) 55%,transparent),color-mix(in srgb,var(--purple-800) 55%,transparent)); }
 .cov{ display:flex; align-items:center; gap:var(--sp-6); } .cov > span{ min-width:var(--sp-24); } .tbl td .cov .btn.xs{ flex:0 0 auto; }
 html[data-tier="xs"] .lpage{ padding:var(--sp-6) var(--sp-6) 0; gap:var(--sp-6); } html[data-tier="xs"] .exp{ padding:var(--sp-6) var(--sp-6) 0; }
 html[data-tier="xs"] .panel{ position:fixed; inset:var(--gnb-h) 0 0 0; width:auto; height:auto; z-index:40; border-radius:0; }
@@ -892,7 +929,7 @@ function gxStat() {
 }
 function fromGalaxyContent(name) {   // HU gxTarget(content): 갤럭시 콘텐츠 노드 이름 → 과정. 없으면 검색으로
   const cd = KMAP[name];
-  if (cd) { S.cd = cd; S.panel = true; S.dtab = 'intro'; S.from = 'galaxy'; S.fskill = null; nav('contents', { force: true }); toast('갤럭시에서 고른 콘텐츠를 콘텐츠 탐색에서 열었어요'); }
+  if (cd) { S.cd = cd; S.panel = true; S.dtab = 'intro'; S.from = 'galaxy'; S.fskill = null; nav('contents', { force: true }); }
   else { S.cq = name; S.cd = null; S.panel = false; nav('contents', { force: true }); toast('가장 가까운 콘텐츠를 검색 결과로 보여 드려요', 'info'); }
 }
 function toGalaxy(skId) {   // 콘텐츠 탐색·상세의 스킬 칩 → 갤럭시의 그 스킬 노드
@@ -908,7 +945,7 @@ const EN = [['studio','LABS Studio','e-palette','ext'],['dash','대시보드','e
 const ES = [['approve','결재 관리'],['plan','계획수립 관리'],['dl','파일 다운로드'],['act','활동/미션'],['guide','이용가이드','ext'],['must','필수교육']];
 const MY_SUBS = [['learn','학습상세'],['live','라이브'],['lm','러닝메이커'],['must','필수교육'],['out','사외교육'],['cred','학점'],['diag','진단'],['plan','계획수립'],['act','활동/미션'],['fav','관심과정'],['scrap','스크랩'],['cal','학습일정 캘린더'],['book','교재 배송현황'],['appr','결재하기'],['team','팀원현황']];
 const CT_SUBS = ['커스텀카테고리1','커스텀카테고리2','공통/직무','리더십','산업별전문직무','외국어','인문교양','자격','사내과정'];
-const LRN_VIEWS = ['my-skills','galaxy','contents','content-detail','learning','lrn-other'];
+const LRN_VIEWS = ['my-skills','galaxy','contents','content-detail','learning','mycanvas','lrn-other'];
 
 function nav(view, o = {}) {
   if (!o.force && dirty()) { openModal({ type: 'leave', next: { view, ...o }, scope: S.view.startsWith('edms') ? 'edms' : 'lrn' }); return; }
@@ -922,7 +959,7 @@ function nav(view, o = {}) {
   const h = $(S.view.startsWith('edms') ? '#epg h1' : (view === 'galaxy' ? '#gxw h1' : '#lpg h1'));
   if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
 }
-const backTarget = () => S.view === 'content-detail' ? 'contents' : S.view === 'galaxy' ? (['contents','content-detail','my-skills','learning'].includes(S.from) ? S.from : 'my-skills') : S.view === 'my-skills' ? 'learning' : 'contents';
+const backTarget = () => S.view === 'content-detail' ? 'contents' : S.view === 'galaxy' ? (['contents','content-detail','my-skills','learning','mycanvas'].includes(S.from) ? S.from : 'my-skills') : S.view === 'my-skills' ? 'learning' : 'contents';
 
 function railOn() { const t = tier(); if (t === 'xs') return false; if (S.view === 'galaxy') return true; if (S.railUser !== null) return S.railUser; if (S.view === 'contents' && S.panel && (t === 'lg' || t === 'xl')) return true; return t === 'md' || t === 'sm'; }
 
@@ -958,27 +995,152 @@ function ePage() {
   $('#epg').innerHTML = h;
 }
 const crumb = (...a) => `<nav class="crumb" aria-label="현재 위치">${a.map((x, i) => i === a.length - 1 ? `<b aria-current="page">${esc(x)}</b>` : `<span>${esc(x)}</span>${ico('right', 's12')}`).join('')}</nav>`;
-/* ---------- 설정 탭: 회사 스킬 정의 | 대상별 스킬 설정 ---------- */
-function coInit() { if (S.co) return; S.etab = 'co'; S.coN = ''; S.coD = '';
-S.co = { st: 'idle', msg: '', rows: [
-  { id: 1, n: '퍼포먼스 마케팅 분석', d: '광고 성과 데이터를 읽고 예산과 타깃을 조정하는 역량', m: 6, p: 12 },
-  { id: 2, n: '콘텐츠 기획', d: '고객 관점에서 주제와 채널별 콘텐츠 흐름을 설계하는 역량', m: 4, p: 9 },
-  { id: 3, n: '브랜드 스토리텔링', d: '브랜드의 가치를 이야기로 전달하는 역량', m: 3, p: 7 },
-  { id: 4, n: '고객 여정 설계', d: '고객 접점별 경험을 정리하고 개선점을 찾는 역량', m: 0, p: 5 } ] }; }
+/* ---------- 설정 탭: 우리 회사 스킬 | 대상별 추천 스킬 설정 ---------- */
+function coInit() { if (S.co) return; S.coN = ''; S.coD = '';
+S.co = { st: 'idle', msg: '', add: null, sel: 'co', ai: null, addC: false, rows: [
+  { id: 1, n: '성과 관리와 피드백', d: '구성원의 성과를 점검하고 구체적인 피드백으로 성장을 이끄는 역량', k: 6, p: 12, pc: 24, orgs: ['d13', 'd15'] },
+  { id: 2, n: '교육 콘텐츠 기획', d: '학습자 관점에서 교육 주제와 학습 흐름을 설계하는 역량', k: 4, p: 9, pc: 12, orgs: ['d13'], ck: ['HLSP88145', 'HLAP00114', 'HLSP67988', 'HLAP20397'] },
+  { id: 3, n: '비즈니스 커뮤니케이션', d: '업무 상황에 맞게 메시지를 명확하고 설득력 있게 전달하는 역량', k: 3, p: 7, pc: 9, orgs: ['d13'] },
+  { id: 4, n: '고객 응대 커뮤니케이션', d: '고객의 요구를 파악해 공감하며 문제를 해결하는 응대 역량', k: 0, p: 5, pc: 6, orgs: ['d13', 'd12'] },
+  { id: 5, n: '데이터 기반 의사결정', d: '데이터를 근거로 판단하고 실행 방향을 정하는 역량', k: 5, p: 10, pc: 18, orgs: ['d15', 'd13'] },
+  { id: 6, n: '비즈니스 협상', d: '이해관계자와 조건을 조율해 합의를 이끌어 내는 역량', k: 2, p: 4, pc: 5, orgs: ['d12'] },
+  { id: 7, n: '생성형 AI 업무 활용', d: '생성형 AI를 업무에 맞게 활용해 결과물을 만드는 역량', k: 6, p: 11, pc: 15, orgs: ['d14', 'd15', 'd13'] },
+  { id: 8, n: '프로젝트 관리', d: '일정과 자원을 관리해 목표 기한 안에 마무리하는 역량', k: 3, p: 6, pc: 7, orgs: ['d14', 'd11'] },
+  { id: 9, n: '재무제표 분석', d: '재무제표를 읽고 비용과 수익 구조를 파악하는 역량', k: 1, p: 3, pc: 3, orgs: ['d22'] } ] };
+  const CO_TT = [['OKR로 만드는 팀 성과 관리','성과 면담 실전 가이드','구성원 피드백 코칭 스킬','목표 설정과 성과 평가 워크숍','리더를 위한 1:1 미팅 노하우','성과 데이터로 보는 팀 성장'],['교육과정 설계 입문(ADDIE)','학습 목표와 평가 설계','마이크로러닝 콘텐츠 기획','교육 시나리오·스토리보드 작성'],['보고서·이메일 비즈니스 글쓰기','설득력 있는 비즈니스 프레젠테이션','팀 협업을 위한 대화 기술'],[],['데이터 리터러시 기초','엑셀로 하는 업무 데이터 분석','대시보드로 읽는 경영 지표','가설 검증과 의사결정 프레임워크','비전공자를 위한 SQL 입문'],['협상 전략과 설득 심리','B2B 계약 협상 실무'],['생성형 AI 업무 자동화 입문','프롬프트 엔지니어링 실무','ChatGPT로 보고서 쓰기','AI 활용 기획서·제안서 작성','업무별 생성형 AI 도구 활용','AI 윤리와 정보 보안 가이드'],['프로젝트 일정·자원 관리 실무','애자일 프로젝트 관리 입문','리스크 관리와 이슈 대응'],['재무제표 읽는 법 기초']];
+  S.co.rows.forEach((w, i) => { w.ppl = coPool(w.pc, i * 3); w.cts = (w.ck || coCk(i, w.k)).map((cd, j) => ({ t: CO_TT[i][j], ty: CM.get(cd).type, img: CM.get(cd).img, sc: 96 - j * 5 - (i * 3) % 7 })); delete w.pc; delete w.k; delete w.ck; }); }
+const CO_NAMES = ['강민서','고은채','권도윤','김서연','남지훈','노하린','류시우','문가온','박세진','배유나','서도현','손예린','신지호','안소율','양태민','오하준','유다은','윤재원','이나연','임도영','장서윤','전해인','정우진','조민아','차현우','최은서','탁지안','한도율','허서진','황지민'];
+const coPool = (n, off) => { const ids = [...PEOPLE.map(x => x.id), ...CO_NAMES.map((_, i) => 'u' + i)], o = []; for (let i = 0; o.length < n && i < ids.length * 2; i++) { const id = ids[(off + i) % ids.length]; if (!o.includes(id)) o.push(id); } return o; };
+const HRD_PPL = [['m1','서지훈','계열사 A › 솔루션영업팀'],['m2','문하은','계열사 A › 솔루션영업팀'],['m3','강태양','계열사 A › 솔루션영업팀'],['m4','임수빈','계열사 A › 솔루션영업팀'],['m5','조은우','계열사 A › HRD컨설팅팀'],['m6','백승민','계열사 A › HRD컨설팅팀'],['m7','신유라','계열사 A › HRD컨설팅팀']].map(([id, name, org]) => ({ id, name, org }));
+const HRD_CT = [{ id: 'sc1', t: '교육 니즈 분석(TNA) 실무', ty: 'online', sc: 94 }, { id: 'sc2', t: '역량 모델링과 교육 로드맵 설계', ty: 'hybrid', sc: 89 }, { id: 'sc3', t: '교육 성과 측정(ROI) 가이드', ty: 'online', sc: 83 }, { id: 'sc4', t: '고객사 제안서 작성법', ty: 'offline', sc: 76 }].map((x, i) => ({ ...x, img: [...CM.values()][i + 1].img }));
+const ctInfo = x => x.cd ? { t: CM.get(x.cd).name, ty: CM.get(x.cd).type } : x;
+const coName = id => (PM.get(id) || HRD_PPL.find(x => x.id === id) || {}).name || CO_NAMES[+String(id).slice(1)] || id;
+const coCk = (i, k) => { const cs = [...CM.keys()]; return Array.from({ length: k }, (_, j) => cs[(i * 2 + j) % cs.length]); };
+const coDept = d => d === 'all' ? '계열사 A 전체' : (ORG.find(c => c.kids.some(x => x[0] === d)) || { name: d === 'd31' || d === 'd32' ? '계열사 A' : '' }).name + ' › ' + DEPT_NAME[d];
+
+/* 더미 대상 매칭: 키워드로 조직·대상자를 갈라 추천(프로토타입용). 둘 다 안 맞으면 정의가 8자 이상일 때 공통 대상, 아니면 매칭 없음 */
+const CO_RULES = [[/데이터|파이썬|분석|SQL|통계|머신러닝/i, ['d15']], [/마케팅|광고|브랜드|콘텐츠|고객|스토리|커뮤니케이션|응대/, ['d13']], [/영업|세일즈|제안|협상/, ['d12']], [/개발|코딩|프로그래밍/, ['d14']]];
+const HRD_RE = /HRD|컨설팅|교육 니즈|로드맵/i;   // 시연 규칙: 「HRD 컨설팅」 계열은 계열사 A 솔루션영업팀·HRD컨설팅팀으로 매칭
+const DEPT_NAME = { d11: '교육팀', d12: '영업팀', d13: '마케팅팀', d14: '개발팀', d15: '데이터 분석팀', d21: '인사팀', d22: '재무팀', d31: '솔루션영업팀', d32: 'HRD컨설팅팀' };
+function coMatch(n, df) {
+  const txt = n + ' ' + df;
+  if (HRD_RE.test(txt)) return { orgs: ['d31', 'd32'].map(d => ({ id: d, name: coDept(d), sel: true })), ppl: HRD_PPL.map(x => ({ id: x.id, name: x.name, org: x.org, sel: true })) };
+  let ds = [];
+  CO_RULES.forEach(([re, d]) => { if (re.test(txt)) d.forEach(x => { if (!ds.includes(x)) ds.push(x); }); });
+  let orgs = ds.map(d => ({ id: d, name: '계열사 A › ' + DEPT_NAME[d], sel: true })), ppl = PEOPLE.filter(x => ds.includes(x.dept)).map(x => ({ id: x.id, name: x.name, org: x.org, sel: true }));
+  if (!ds.length && df.length >= 8) { orgs = [{ id: 'all', name: '계열사 A 전체', sel: true }]; ppl = PEOPLE.filter(x => x.org.startsWith('계열사 A')).slice(0, 4).map(x => ({ id: x.id, name: x.name, org: x.org, sel: true })); }
+  return { orgs, ppl };
+}
+function coMatchC(n, df) {
+  if (HRD_RE.test(n + ' ' + df)) return HRD_CT.map(x => ({ ...x, sel: true }));
+  return coCk(hsh(n) % 7, 3).map((cd, j) => ({ id: cd, cd, t: CM.get(cd).name, ty: CM.get(cd).type, img: CM.get(cd).img, sc: 92 - j * 7, sel: true }));
+}
+const coAddNew = () => ({ tst: 'idle', orgs: [], ppl: [], cst: 'idle', cts: [] });
+/* 추천 대상(t) / 콘텐츠(c) 영역별 AI 매칭: 약 1초 로딩 후 결과. 스킬명만 있으면 동작(정의가 비어 있어도 키워드 규칙으로 매칭) */
+function coRun(kind, instant) {
+  coInit(); const a = S.co.add || (S.co.add = coAddNew()), n = S.coN.trim(), df = S.coD.trim(), k = kind === 't' ? 'tst' : 'cst'; a[k] = 'matching';
+  const fin = () => { if (S.co.add !== a || a[k] !== 'matching') return; if (kind === 't') { const t = coMatch(n, df); a.orgs = t.orgs; a.ppl = t.ppl; } else a.cts = coMatchC(n, df); a[k] = 'ready'; if (S.view === 'edms-list' && S.etab === 'co' && S.co.sel === 'add') { render(); focusFid(kind === 't' ? 'co-tai' : 'co-cai'); } };
+  if (instant) fin(); else setTimeout(fin, 1000);
+}
+function coTgt(w) { return `조직 ${(w.orgs || []).length}개 / 대상자 ${(w.ppl || []).length}명`; }
+const coR = n => n >= 20 ? 17 : n >= 15 ? 14 : n >= 10 ? 11 : n >= 6 ? 9 : 7;   // 대상자 수 → 노드 크기(5단계)
+/* 우리 회사 스킬: 연수원 스킬 갤럭시(.gxm/.nd)와 같은 노드·선·라벨·배경 표현으로 재현. 가운데 = 회사, 주변 = 등록한 회사 스킬 */
+function coPlanet(r) {   // 회사 노드(참고 영상 스타일): 어두운 원판 + 가운데 고정 흰색 dot + 닫힌 흰색 링(지름을 축으로 3D 회전: 원→타원→선→반대쪽 타원→원, 5s linear, 링 뒤쪽 절반은 원판 뒤로). 글로우 없음. 색은 HDS 토큰(color-mix·투명도)만
+  const R = r, rr = (R - R * .035).toFixed(2), f = n => n.toFixed(2);
+  const half = (cls, sw) => `<path class="plrg ${cls}" d="M0 -${rr} A${rr} ${rr} 0 0 ${sw} 0 ${rr}" fill="none" stroke="url(#plR)" stroke-width="${f(R * .14)}" vector-effect="non-scaling-stroke"/>`;
+  return `<g class="pl"><defs>
+   <radialGradient id="plD" cx="50%" cy="50%" r="50%"><stop offset="0%" style="stop-color:var(--text-100)"/><stop offset="60%" style="stop-color:color-mix(in srgb,var(--btn-neutral) 40%,var(--text-100))"/><stop offset="100%" style="stop-color:color-mix(in srgb,var(--selected-fill) 55%,var(--btn-neutral))"/></radialGradient>
+   <linearGradient id="plR" gradientUnits="userSpaceOnUse" x1="0" y1="-${rr}" x2="0" y2="${rr}"><stop offset="0%" style="stop-color:var(--white-100)"/><stop offset="45%" style="stop-color:color-mix(in srgb,var(--white-100) 70%,var(--selected-fill))"/><stop offset="100%" style="stop-color:var(--white-100);stop-opacity:.18"/></linearGradient></defs>
+   <circle r="${f(R * 1.04)}" style="fill:var(--text-100)"/>
+   <g class="plb">${half('plrb', 1)}${half('pllb', 0)}</g>
+   <circle r="${f(R * .82)}" fill="url(#plD)"/>
+   <circle r="${f(R * .13)}" style="fill:var(--white-100)"/>
+   <g class="plf">${half('plrf', 1)}${half('pllf', 0)}</g></g>`;
+}
+function coNodeHtml(o) {
+  const r = o.r, L = gxLines(o.name, 110), lw = Math.max(...L.map(gxLW)) * 0.96, d = o.d;   // 라벨 12px(--ts-b12m) 기준 폭
+  const ic = o.noic ? '' : GIC[d].replace('<svg viewBox="0 0 24 24"', `<svg class="ic" x="${(-r * .48).toFixed(1)}" y="${(-r * .48).toFixed(1)}" width="${(r * .96).toFixed(1)}" height="${(r * .96).toFixed(1)}" viewBox="0 0 24 24"`);
+  const lab = `<g class="lbo" transform="translate(0 ${(r + 5).toFixed(1)})"><g class="lb">${o.fc ? `<rect x="${(-lw / 2).toFixed(1)}" y="-1" width="${lw.toFixed(1)}" height="${L.length * 16 + 6}" rx="8"/>` : ''}${L.map((l, i) => `<text y="${14 + i * 16}">${esc(l)}</text>`).join('')}</g></g>`;
+  const born = o.born ? ` style="--fx:${(300 - o.x).toFixed(1)}px;--fy:${(190 - o.y).toFixed(1)}px"` : '';
+  return `<g class="nd d-${d}${o.fd ? ' fd' : ''}${o.fc ? ' fc' : ''}" data-id="${o.id}" data-act="${o.act || 'gmSel'}" data-fid="${o.fid || 'gm-' + o.id}" tabindex="0" role="button" aria-label="${esc(o.name)}${o.tip ? ', ' + o.tip : ''}" ${o.act ? '' : `aria-pressed="${!!o.fc}"`} transform="translate(${o.x.toFixed(1)} ${o.y.toFixed(1)})" style="--c:${GCOL[d]}"><title>${esc(o.name)}${o.tip ? ' · ' + o.tip : ''}</title><g class="nb${o.born ? ' born' : ''}"${born}>${d === 'me' && !o.noring ? `<circle class="mering" r="${(r + 4).toFixed(1)}"/>` : ''}${d === 'me' && o.noring ? coPlanet(r) : `<svg class="shp" x="${-r}" y="${-r}" width="${r * 2}" height="${r * 2}" viewBox="0 0 100 100">${GSHP[d]}</svg>`}${ic}${lab}</g></g>`;
+}
+const CO_SLOTS = [[390, 56], [132, 188], [568, 280], [276, 122], [374, 410], [500, 205], [58, 283], [448, 340], [227, 345], [480, 115], [120, 365], [255, 420]];   // 고정 배치: 거리(0.6~1.0)·각도 간격을 불균일하게 손으로 정한 값(새로고침·재시연해도 같음). 13번째부터는 빈 곳을 계산해 놓음
+function coGxMap() {
+  const c = S.co, rows = c.rows, n = rows.length, cx = 320, cy = 235, sel = c.sel;
+  const placed = [], pos = rows.map((w, i) => {
+    let q = CO_SLOTS[i];
+    if (!q) { let best = null, bd = -1; for (let k = 0; k < 72; k++) { const an = k * 2.399963 + .7, f = .6 + ((k * 37) % 41) / 100, x = cx + Math.cos(an) * 285 * f, y = cy + Math.sin(an) * 190 * f; if (x < 50 || x > 590 || y < 45 || y > 415) continue; const d = Math.min(...placed.concat([[cx, cy + 20]]).map(p => Math.hypot(p[0] - x, (p[1] - y) * 1.3))); if (d > bd) { bd = d; best = [x, y]; } } q = best || [cx + 200, cy + 150]; }
+    placed.push(q); return { w, x: q[0], y: q[1] };
+  });
+  const ed = pos.map(q => `<line style="--c:${GCOL.skill}" class="${(q.w.id === c.newId ? 'eb ' : '') + (sel === q.w.id || sel === 'co' ? 'hot' : '')}" x1="${cx}" y1="${cy}" x2="${q.x.toFixed(1)}" y2="${q.y.toFixed(1)}"/>`).join('');
+  const nd = [coNodeHtml({ id: 'co', d: 'me', name: '아레테 아카데미아', r: 16, noic: true, noring: true, x: cx, y: cy, fc: sel === 'co' })].concat(pos.map(q => coNodeHtml({ id: q.w.id, d: 'skill', name: q.w.n, r: coR(q.w.ppl.length), x: q.x, y: q.y, fc: sel === q.w.id, fd: sel !== 'co' && sel !== q.w.id && sel !== 'add', born: q.w.id === c.newId, tip: coTgt(q.w) }))).join('');
+  const sk = (() => { let sd = 11; const rnd = () => (sd = (sd * 16807) % 2147483647) / 2147483647, o = []; for (let i = 0; i < 110; i++) o.push(`<circle cx="${(rnd() * 560).toFixed(0)}" cy="${(rnd() * 560).toFixed(0)}" r="${(.4 + rnd() * 1.1).toFixed(1)}" opacity="${(.12 + rnd() * .4).toFixed(2)}"/>`); return o.join(''); })();
+  return `<div class="gxm" aria-label="우리 회사 스킬 갤럭시 지도: 노드를 누르면 정보가 오른쪽에 보여요. 대상자가 많을수록 노드가 커요"><canvas class="sky cosky" aria-hidden="true"></canvas><svg class="gxs" viewBox="0 0 640 470" role="group" aria-label="회사 스킬 ${n}개">${'<g class="ge">' + ed + '</g>'}${nd}</svg></div>`;
+}
+/* 배경 별: 연수원 스킬 갤럭시(skill-galaxy-v2 #sky)와 같은 방식 — 깊이(z)별로 왼쪽 아래로 천천히 흐르고, 별마다 위상이 달라 깜빡이며, 화면 밖으로 나가면 반대편에서 다시 들어온다. prefers-reduced-motion이면 정지 */
+const COSKY = { st: Array.from({ length: 110 }, () => ({ x: Math.random(), y: Math.random(), z: Math.pow(Math.random(), 1.8) * .9 + .1, tw: Math.random() * 6.28 })), last: 0, on: false };
+function coSkyFrame(now) {
+  const cv = document.querySelector('canvas.cosky'); requestAnimationFrame(coSkyFrame);
+  const gs = document.querySelector('.cogx .gxs'); if (gs) { const m = gs.getScreenCTM(); if (m && m.a > 0) { const ik = (1 / m.a).toFixed(4); if (gs.style.getPropertyValue('--ik') !== ik) gs.style.setProperty('--ik', ik); } }   // 맵 SVG 확대 배율의 역수 → 라벨을 화면 1:1(HDS 12px)로 그림
+  if (!cv) { COSKY.last = now; return; }
+  const dpr = Math.min(2, window.devicePixelRatio || 1), w = cv.clientWidth, h = cv.clientHeight; if (w < 1 || h < 1) return;
+  if (cv.width !== Math.round(w * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); }
+  const dt = Math.min(50, now - COSKY.last) / 1000; COSKY.last = now;
+  const rm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches, ctx = cv.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, w, h); ctx.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--static-white').trim() || 'white';
+  for (const q of COSKY.st) {
+    if (!rm) { q.x = (q.x + (-16 * q.z * dt) / w + 1) % 1; q.y = (q.y + (5 * q.z * dt) / h + 1) % 1; q.tw += dt * (.6 + q.z * 1.6); }
+    ctx.globalAlpha = Math.min(1, (.14 + .5 * q.z) * (.6 + .4 * Math.sin(q.tw)) + .1); ctx.beginPath(); ctx.arc(q.x * w, q.y * h, (.6 + q.z * 1.8) / 2, 0, 6.2832); ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+}
+if (typeof requestAnimationFrame === 'function') requestAnimationFrame(coSkyFrame);
+/* 대상자 프로필: assets에 인물 이미지가 hu-avatar 하나뿐이라, HDS 색 토큰 8종 × 이름 글자 아바타로 사람마다 다르게 지정(같은 사람은 항상 같은 색) */
+const coAv = (id, nm, sm) => { const m = /^m(\d)$/.exec(String(id)), k = m ? (+m[1] - 1) % 8 : hsh(String(id)) % 8;   // HDS avatar 컴포넌트 type=image-01~08(Figma ACoyfy1EcWnzwBDPZ39vIz, 6:3466~6:3480) 사진
+  return `<span class="av${sm ? ' s' : ''}" aria-hidden="true"><img src="assets/hds-avatar-${k + 1}.png" alt="" loading="lazy"></span>`; };
+function coPanel() {
+  const c = S.co, sel = c.sel, sum = k => c.rows.reduce((a, r) => a + k(r), 0);
+  if (sel === 'add') return coAddPanel();
+  const w = c.rows.find(x => x.id === sel);
+  if (!w) {
+    const bt = (t, f) => `<button type="button" class="btn outline xs" data-fid="${f}">${t}</button>`, noC = c.rows.filter(r => !r.cts.length);
+    const cards = [['등록 스킬', c.rows.length + '개', '우리 회사가 정의한 스킬', `<button type="button" class="btn primary xs" data-act="coOpenAdd" data-fid="co-open">${ico('plus')}스킬 추가</button>`], ['매칭된 콘텐츠', sum(r => r.cts.length) + '개', '스킬에 연결된 콘텐츠 합계', bt('상세 보기', 'co-dt-c')], ['학습이력 연결', sum(r => r.p) + '명', '학습이력이 스킬로 이어진 구성원', bt('상세 보기', 'co-dt-p')], ['매칭 콘텐츠 없는 스킬', noC.length + '개', noC.map(r => esc(r.n)).join(', ') || '모든 스킬에 콘텐츠가 있어요', bt('러닝메이커로 만들기', 'co-lm-all')]];
+    return `<div class="cp cp-co"><h2>우리 회사 스킬</h2><ul class="cp-big1" aria-label="회사 스킬 현황">${cards.map(([l, v, d, b]) => `<li><small>${l}</small><b>${v}</b><span>${d}</span>${b}</li>`).join('')}</ul></div>`;
+  }
+  const L = 8, pl = w.ppl.slice(0, L).map(i => `<span class="skc">${coAv(i, coName(i), 1)}${esc(coName(i))}</span>`).join('') + (w.ppl.length > L ? `<span class="skc">외 ${w.ppl.length - L}명</span>` : ''), on = (w.orgs || []).map(o => `<span class="skc">${esc(coDept(o))}</span>`).join('');
+  const busy = c.ai && c.ai.id === w.id, AIB = (act, t, k) => `<button type="button" class="btn-ai" data-act="${act}" data-fid="co-${k}" ${busy ? 'disabled' : ''}>${ico('sparkle')}<span>${busy && c.ai.k === k ? '분석하고 있어요…' : t}</span></button>`;
+  const addc = c.addC ? `<div class="cp-box"><div class="fld"><label for="co-csel">추가할 콘텐츠</label><select class="inp" id="co-csel" data-inp="coCsel" data-fid="co-csel">${[...CM.values()].filter(x => !w.cts.some(y => y.cd === x.cd)).map(x => `<option value="${x.cd}">${esc(x.name)}</option>`).join('')}</select></div><div class="cmb"><button type="button" class="btn outline xs" data-act="coAddCNo" data-fid="co-cno">취소</button><button type="button" class="btn primary xs" data-act="coAddCOk" data-fid="co-cok">추가</button></div></div>` : '';
+  return `<div class="cp"><h2>${esc(w.n)}</h2><p>${esc(w.d)}</p><dl class="cp-dl"><dt>추천 대상 조직</dt><dd>${on || '<span class="muted">없음</span>'}</dd><dt>추천 대상자 ${w.ppl.length}명</dt><dd>${pl || '<span class="muted">없음</span>'}</dd></dl>
+   <section class="cp-sec"><h3>매칭 콘텐츠 ${w.cts.length}개</h3><div class="cp-acts"><button type="button" class="btn outline xs" data-act="coAddC" data-fid="co-addc" ${busy ? 'disabled' : ''}>${ico('plus')}콘텐츠 직접 추가</button>${AIB('coAiC', 'AI로 콘텐츠 매칭', 'aic')}${AIB('coAiP', 'AI로 대상자 매칭', 'aip')}</div>${addc}
+   ${w.cts.length ? `<ul class="cp-ct">${w.cts.map(x => { const k = ctInfo(x); return `<li class="${x.isNew ? 'new' : ''}"><b>${esc(k.t)}</b><small>${TYPE_LBL[k.ty]} · ${x.sc === '직접' ? '직접 추가' : '매칭 ' + x.sc + '%'}</small></li>`; }).join('')}</ul><div class="cp-lk"><button type="button" class="btn outline xs" data-fid="co-mc-${w.id}">매칭 콘텐츠 상세 보기</button><button type="button" class="btn outline xs" data-fid="co-pc-${w.id}">학습이력 연결 ${w.p}명 상세 보기</button></div>` : `<p class="muted">매칭된 콘텐츠가 없어요.</p><div class="cp-lk"><button type="button" class="btn outline xs" data-fid="co-lm-${w.id}">러닝메이커로 만들기</button><button type="button" class="btn outline xs" data-fid="co-pc-${w.id}">학습이력 연결 ${w.p}명 상세 보기</button></div>`}</section></div>`;
+}
+function coAddPanel() {
+  const a = S.co.add || (S.co.add = coAddNew()), tr = a.tst === 'matching', cr = a.cst === 'matching', run = tr || cr;
+    const ck = (k, x, sub) => `<label class="cmk"><input type="checkbox" data-act="coSel" data-k="${k}" data-id="${x.id}" data-fid="co-m-${k}${x.id}" ${x.sel ? 'checked' : ''}>${k === 'p' ? coAv(x.id, x.name) : k === 'c' && x.img ? `<img class="cmk-th" src="${x.img}" alt="" loading="lazy" onerror="this.remove()">` : ''}<span class="cmk-t"><b>${esc(x.name || x.t)}</b>${sub ? `<small>${esc(sub)}</small>` : ''}</span>${k === 'c' ? `<button type="button" class="btn outline xxs" data-fid="co-dtl-${x.id}">상세 보기</button>` : ''}</label>`;
+  const wait = t => `<div class="cp-box" role="status"><span class="muted">${t}</span><div class="coprog" aria-hidden="true"><i></i></div></div>`;
+  const AI = (act, k, on) => `<button type="button" class="btn-ai" data-act="${act}" data-fid="co-${k}" ${on ? 'disabled' : ''}>${ico('sparkle')}<span>AI로 매칭</span></button>`;
+  const nm = esc(S.coN.trim() || '스킬');
+  let tb = '', cb = '';
+  if (tr) tb = wait(`AI가 「${nm}」에 맞는 대상 조직과 대상자를 찾고 있어요`);
+  else if (a.tst === 'ready' || a.tst === 'manual') tb = (!a.orgs.length && !a.ppl.length) ? `<div class="cp-box"><p>매칭된 대상이 없어요</p></div>` : `<div class="cp-box"><div class="cmg"><div><h4>대상 조직 ${a.orgs.filter(x => x.sel).length}/${a.orgs.length}</h4><div class="${a.tst === 'manual' ? 'cmk-sc' : ''}">${a.orgs.map(x => ck('o', x)).join('')}</div></div><div><h4>대상자 ${a.ppl.filter(x => x.sel).length}/${a.ppl.length}</h4><div class="${a.tst === 'manual' ? 'cmk-sc' : ''}">${a.ppl.map(x => ck('p', x, x.org)).join('')}</div></div></div></div>`;
+  if (cr) cb = wait(`AI가 「${nm}」에 맞는 콘텐츠를 찾고 있어요`);
+  else if (a.cst === 'ready' || a.cst === 'manual') cb = !a.cts.length ? `<div class="cp-box"><p>매칭된 콘텐츠가 없어요</p></div>` : `<div class="cp-box"><h4>콘텐츠 ${a.cts.filter(x => x.sel).length}/${a.cts.length}</h4><div class="${a.cst === 'manual' ? 'cmk-sc' : ''}">${a.cts.map(x => ck('c', x, a.cst === 'manual' ? TYPE_LBL[x.ty] : TYPE_LBL[x.ty] + ' · 매칭 ' + x.sc + '%')).join('')}</div></div>`;
+  return `<div class="cp cp-add"><div class="cp-scr"><h2>스킬 추가</h2><div class="fld"><label for="co-n">스킬명</label><input class="inp" id="co-n" data-inp="coN" data-fid="co-n" placeholder="예: 데이터 기반 의사결정" value="${esc(S.coN)}"></div><div class="fld"><label for="co-d">스킬 정의</label><input class="inp" id="co-d" data-inp="coD" data-fid="co-d" placeholder="스킬이 의미하는 역량을 적어 주세요" value="${esc(S.coD)}"></div>
+  <section class="cp-zone" aria-label="추천 대상"><h3>추천 대상</h3><div class="cp-zb">${AI('coTAi', 'tai', run)}<button type="button" class="btn outline" data-act="coTMan" data-fid="co-tman" aria-pressed="${a.tst === 'manual'}" ${run ? 'disabled' : ''}>직접 선택</button></div>${tb}</section>
+  <section class="cp-zone" aria-label="콘텐츠"><h3>콘텐츠</h3><div class="cp-zb">${AI('coCAi', 'cai', run)}<button type="button" class="btn outline" data-fid="co-clm">러닝메이커로 만들기</button><button type="button" class="btn outline" data-act="coCMan" data-fid="co-cman" aria-pressed="${a.cst === 'manual'}" ${run ? 'disabled' : ''}>직접 선택</button></div>${cb}</section></div>
+  <div class="cmb bot"><button type="button" class="btn outline" data-act="coMno" data-fid="co-mno">취소</button><button type="button" class="btn primary" data-act="coAdd" data-fid="co-add" ${run ? 'disabled' : ''}>스킬 추가</button></div></div>`;
+}
 function eTabs(list) {
-  coInit();
+  coInit(); if (!S.etab || S.etab === 'dash') S.etab = 'co';
   const i = list.indexOf('<div class="econ">'), head = list.slice(0, i);
-  const tabs = `<div class="tabs etabs" role="tablist" aria-label="추천 스킬 설정 탭">${[['co', '회사 스킬 정의'], ['list', '대상별 추천 스킬 설정']].map(([k, n]) => `<button type="button" role="tab" aria-selected="${S.etab === k}" data-act="coTab" data-k="${k}" data-fid="e-tab-${k}">${n}</button>`).join('')}</div>`;
+  const tabs = `<div class="tabs etabs" role="tablist" aria-label="추천 스킬 설정 탭">${[['co', '우리 회사 스킬'], ['list', '대상별 추천 스킬 설정']].map(([k, n]) => `<button type="button" role="tab" aria-selected="${S.etab === k}" data-act="coTab" data-k="${k}" data-fid="e-tab-${k}">${n}</button>`).join('')}</div>`;
   return head + tabs + (S.etab === 'co' ? coPage() : list.slice(i));
 }
 function coPage() {
-  const c = S.co, done = c.st === 'done', run = c.st === 'running';
-  const sum = done ? `<div class="cosum" role="status"><div><small>등록 스킬</small><b>${c.rows.length}개</b></div><div><small>매칭된 콘텐츠</small><b>${c.rows.reduce((a, r) => a + r.m, 0)}개</b></div><div><small>학습이력 연결</small><b>${c.rows.reduce((a, r) => a + r.p, 0)}명</b></div></div>` : '';
-  const rows = c.rows.map(r => `<tr><td class="tgt">${esc(r.n)}</td><td>${esc(r.d)}</td>${done ? `<td class="ac"><div class="cov">${r.m ? `<span>${r.m}개</span>` : `<span class="muted">0개</span>`}<button type="button" class="btn outline xs" data-fid="co-mc-${r.id}">상세 보기</button></div></td><td class="ac"><div class="cov"><span>${r.p}명</span><button type="button" class="btn outline xs" data-fid="co-pc-${r.id}">상세 보기</button></div></td><td class="ac">${r.m ? '' : `<button type="button" class="btn outline xs" data-fid="co-lm-${r.id}">러닝메이커로 만들기</button>`}</td>` : ''}</tr>`).join('');
-  return `<div class="econ"><div class="coadd"><div class="fld"><label for="co-n">스킬명</label><input class="inp" id="co-n" data-inp="coN" data-fid="co-n" placeholder="예: 데이터 기반 의사결정" value="${esc(S.coN)}"></div><div class="fld grow"><label for="co-d">스킬 정의</label><input class="inp" id="co-d" data-inp="coD" data-fid="co-d" placeholder="스킬이 의미하는 역량을 적어 주세요" value="${esc(S.coD)}"></div><button type="button" class="btn outline" data-act="coAdd" data-fid="co-add">${ico('plus')}스킬 추가</button></div>
-  <div class="sort"><div class="l"><span class="cnt">등록한 회사 스킬 ${c.rows.length}개</span></div><div class="r">${run ? `<span class="muted" role="status">${esc(c.msg)}</span>` : ''}<button type="button" class="btn-ai" data-act="coRun" data-fid="co-run" ${run ? 'disabled' : ''}>${ico('sparkle')}<span>${done ? '다시 학습 및 매칭' : 'AI 학습 및 매칭'}</span></button></div></div>
-  ${run ? '<div class="coprog" aria-hidden="true"><i></i></div>' : ''}${sum}
-  <div class="tbl-w"><table class="tbl"><caption class="sr">회사 스킬 정의 목록</caption><thead><tr><th scope="col">스킬명</th><th scope="col">스킬 정의</th>${done ? '<th scope="col" class="ac">매칭된 콘텐츠</th><th scope="col" class="ac">학습이력 연결</th><th scope="col" class="ac"></th>' : ''}</tr></thead><tbody>${rows}</tbody></table></div></div>`;
+  const c = S.co;
+  return `<div class="cogx"><div class="fdark fd1"><section class="fsec dk" aria-label="우리 회사 스킬 갤럭시"><div class="gxrow"><div class="gxwrap">${coGxMap()}<div class="gxo">
+   <div class="vseg gxo-v" role="radiogroup" aria-label="보기 형태"><button type="button" role="radio" aria-checked="true" aria-pressed="true" data-fid="co-v-gx">갤럭시</button><button type="button" role="radio" aria-checked="false" aria-pressed="false" aria-disabled="true" data-fid="co-v-tree">트리</button></div>
+   <div class="gxo-l"><div class="gxo-f"><span class="gxo-c">${gico('skill', 18)}스킬 ${c.rows.length}</span></div><p role="status">대상자가 많을수록 노드가 커요 · 노드를 누르면 정보를 볼 수 있어요</p></div></div></div>
+   <aside class="gxpn" aria-label="정보 패널">${coPanel()}</aside></div></section></div></div>`;
 }
 function ePOther() {
   return `<div class="etitle"><h1>${esc(S.other || '페이지명')}</h1>${crumb('홈', S.other || '페이지명')}</div><div class="econ"><div class="empty"><p>이 메뉴는 이번 시연 범위가 아니에요.</p><p class="muted" style="margin-top:var(--sp-2)">스킬 갤럭시 설정에서 시연해 주세요.</p><button type="button" class="btn outline" style="margin-top:var(--sp-6)" data-act="eToSkill" data-fid="eo-go">스킬 갤럭시 설정으로 가기</button></div></div>`;
@@ -1276,7 +1438,7 @@ function saveForm() {
   if (e.t || e.k) { S.formErr = e; S.perr = { t: e.t ? (f.type === 'org' ? '조직을 하나 이상 선택해 주세요.' : '구성원을 한 명 이상 추가해 주세요.') : '', k: e.k && !e.t ? '스킬·커리어·콘텐츠를 하나 이상 선택해 주세요.' : '' }; S.fstep = e.t ? 1 : 2; render(); focusFid('st-' + S.fstep); return false; }
   const rec = { id: f.id || ('st' + (++S.seq)), type: f.type, targets: [...f.targets], skills: [...f.skills], careers: [...(f.careers || [])], contents: [...(f.contents || [])], upd: '2026-12-03' };
   if (f.id) S.settings = S.settings.map(s => s.id === f.id ? rec : s); else S.settings.unshift(rec);
-  S.newId = rec.id; S.form = null; S.formErr = null; nav('edms-list', { force: true }); toast('스킬 설정을 적용했어요'); return true;
+  S.newId = rec.id; S.form = null; S.formErr = null; S.fApplied = true; nav('edms-list', { force: true }); toast('스킬 설정을 적용했어요'); return true;
 }
 
 /* ---------- 연수원 GNB · LNB (Figma 50626:68816 / 50626:68832) ---------- */
@@ -1315,7 +1477,7 @@ function lPage() {
   $('#lpg').hidden = g; $('#gxw').hidden = !g;
   if (g) { gxPage(); return; }
   let h = '';
-  if (v === 'my-skills') h = pMySkills(); else if (v === 'contents') h = pContents(); else if (v === 'content-detail') h = pDetailPage(); else if (v === 'learning') h = pLearning(); else h = `<div class="lpage"><div class="ptitle"><h1>${esc(S.other || 'Home')}</h1></div><div class="card"><div class="empty"><p>이 화면은 이번 시연 범위가 아니에요.</p><button type="button" class="btn outline" style="margin-top:var(--sp-6)" data-act="lNav" data-v="my-skills" data-fid="lo-go">내 스킬로 가기</button></div></div></div>`;
+  if (v === 'my-skills') h = pMySkills(); else if (v === 'contents') h = pContents(); else if (v === 'content-detail') h = pDetailPage(); else if (v === 'learning') h = pLearning(); else if (v === 'mycanvas') h = pMyCanvas(); else h = `<div class="lpage"><div class="ptitle"><h1>${esc(S.other || 'Home')}</h1></div><div class="card"><div class="empty"><p>이 화면은 이번 시연 범위가 아니에요.</p><button type="button" class="btn outline" style="margin-top:var(--sp-6)" data-act="lNav" data-v="my-skills" data-fid="lo-go">내 스킬로 가기</button></div></div></div>`;
   $('#lpg').innerHTML = h;
 }
 const GXV = { tall: false, fs: false };
@@ -1423,6 +1585,49 @@ function detailBody(c, w) {
    <div role="tabpanel" id="${w}-tp" aria-labelledby="${w}-tab-${tab}">${body}</div></div>`;
 }
 /* 마이 Canvas 학습상세 — 종료한 수료 학습에 '획득 스킬' */
+
+/* ---------- 마이캔버스 홈 (Figma @마이캔버스_홈 104983:601415 라이트): 가운데 열 = 나의 스킬 갤럭시(위) + 캘린더(아래) ---------- */
+const MC_TABS = [['all', '전체'], ['ing', '학습중'], ['plan', '예정'], ['end', '종료']];
+const MC_ST = { ing: '학습중', plan: '예정', end: '종료' };
+function mcThumb(c, cls = '') { return `<div class="mc-th ${cls}"><img src="${c.img}" alt="" loading="lazy" onerror="this.remove()"></div>`; }
+function mcSkillMap() {   // 연수원 스킬 갤럭시 첫 화면(깊이 1)과 같은 구성에서 콘텐츠 노드만 뺀 것: 가운데 나(프로필 이미지) + 목표·관심 커리어 + 보유 스킬. 캘린더 카드와 같은 높이로 낮춰 노드를 줄이고 재배치
+  const P = PERSONA.p1 || {}, cx = 200, cy = 155, nm = id => (ITM.get(id) || SKM.get(id) || { name: id }).name;
+  const sp = [[55, 140], [85, 225], [165, 262], [275, 245]];
+  const items = [[P.goal || 'c3', 'career', 300, 100], [(P.interest || [])[0], 'career', 215, 62], [(P.interest || [])[1], 'career', 345, 195], ...(P.own || []).map((id, i) => [id, 'skill', sp[i][0], sp[i][1]])].filter(x => x[0]);
+  const ed = items.map(q => `<line x1="${cx}" y1="${cy}" x2="${q[2]}" y2="${q[3]}"/>`).join('');
+  const me = `<g class="nd d-me" data-id="me" data-act="mcNode" data-fid="mc-n-me" tabindex="0" role="button" aria-label="나, 연수원 스킬 갤럭시로 이동" transform="translate(${cx} ${cy})" style="--c:${GCOL.me}"><title>나</title><g class="nb"><circle class="mering" r="24"/><clipPath id="mcAv"><circle r="20"/></clipPath><image href="assets/hu-avatar.webp" x="-20" y="-20" width="40" height="40" clip-path="url(#mcAv)" preserveAspectRatio="xMidYMid slice"/><circle r="20" fill="none" stroke="var(--c)" stroke-width="1.5"/></g></g>`;
+  const nd = [me].concat(items.map(q => coNodeHtml({ id: q[0], d: q[1], name: nm(q[0]), r: q[1] === 'career' ? 13 : 11, x: q[2], y: q[3], act: 'mcNode', fid: 'mc-n-' + q[0] }))).join('');
+  const sk = (() => { let sd = 5; const rnd = () => (sd = (sd * 16807) % 2147483647) / 2147483647, o = []; for (let i = 0; i < 70; i++) o.push(`<circle cx="${(rnd() * 400).toFixed(0)}" cy="${(rnd() * 310).toFixed(0)}" r="${(.4 + rnd() * 1.1).toFixed(1)}" opacity="${(.12 + rnd() * .4).toFixed(2)}"/>`); return o.join(''); })();
+  return `<div class="gxm mcgx" aria-label="나의 스킬 갤럭시: 노드를 누르면 연수원 스킬 갤럭시로 이동해요"><svg class="sky" viewBox="0 0 400 310" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${sk}</svg><svg class="gxs" viewBox="0 0 400 310" role="group" aria-label="목표·관심 커리어와 보유 스킬 ${items.length}개"><g class="ge">${ed}</g>${nd}</svg></div>`;
+}
+function pMyCanvas() {
+  const T = S.mcTab || 'all', cs = [...CM.values()], st = ['ing', 'ing', 'plan', 'plan', 'end', 'end'], list = cs.slice(0, 6).map((c, i) => ({ c, s: st[i] })), shown = list.filter(x => T === 'all' || x.s === T);
+  const cnt = k => k === 'all' ? list.length : list.filter(x => x.s === k).length;
+  const hd = (t, extra = '') => `<div class="mc-h"><h2>${t}${ico('right', 's12')}</h2>${extra}</div>`;
+  const pts = Array.from({ length: 49 }, (_, i) => { const t = .17 + i / 48 * .8, w = t < .55 ? .13 : .2, v = Math.max(Math.exp(-(((t - .55) / w) ** 2)), .02); return [t * 300, 150 - v * 120]; }), pl = pts.map(q => q.map(x => x.toFixed(1)).join(',')).join(' ');
+  const days = [[11, '일'], [12, '월'], [13, '화'], [14, '수'], [15, '목'], [16, '금'], [17, '토']];
+  const mini = (cd, ex) => { const c = CM.get(cd); return `<li class="mc-it">${mcThumb(c)}<div><b>${esc(c.name)}</b>${ex}</div></li>`; };
+  const ch = [['리더십 레벨업 라운지', '박원종님이 새 글을 업로드했습니다.', '새로 시작한 온라인 강의에 대한 소개와 추천 이유입니다.'], ['리더십 레벨업 라운지', '김지은님이 새 글을 업로드했습니다.', '업무가이드v1.0 외 2개 파일을 첨부했습니다.'], ['리더십 레벨업 라운지', '김지우님이 새 댓글을 작성했습니다.', '연수원에서 준비한 2025년 상반기 리더십 과정을 안내드립니다.'], ['리더십 레벨업 라운지', '최수연님이 새 댓글을 작성했습니다.', '새로 구입한 가구로 꾸민 거실 인테리어 사진입니다.']];
+  const seg = (a, b) => `<div class="mc-seg" role="tablist"><button type="button" role="tab" aria-selected="true" class="on">${a}</button><button type="button" role="tab" aria-selected="false">${b}</button></div>`;
+  return `<div class="lpage mcp"><h1 class="sr">마이캔버스</h1><div class="mcv">
+  <section class="mcc mcsg" aria-label="나의 스킬 갤럭시"><div class="mc-h"><h2><button type="button" class="mc-lk" data-act="mcNode" data-id="me" data-fid="mc-sg">나의 스킬 갤럭시${ico('right', 's12')}</button></h2></div>${mcSkillMap()}</section>
+  <section class="mcc span2" aria-label="나의 학습 여정">${hd('나의 학습 여정을 살펴볼까요?')}
+   <div class="mc-tabs" role="tablist" aria-label="학습 상태">${MC_TABS.map(([k, n]) => `<button type="button" role="tab" aria-selected="${T === k}" class="${T === k ? 'on' : ''}" data-act="mcTab" data-t="${k}" data-fid="mc-t-${k}">${n} ${cnt(k)}</button>`).join('')}</div>
+   <ul class="mc-jr">${shown.map(({ c, s: x }) => `<li>${mcThumb(c)}<div class="mc-tg">${x === 'ing' ? '<span class="bd brand">학습중</span>' : `<span class="bd">${MC_ST[x]}</span>`}</div><b>${esc(c.name)}</b></li>`).join('')}</ul></section>
+  <section class="mcc mcl" aria-label="이만큼 학습했어요">${hd('이만큼 학습했어요', '<span class="mc-more" role="img" aria-label="더보기"><svg viewBox="0 0 16 4" width="16" height="4" fill="currentColor" aria-hidden="true"><circle cx="2" cy="2" r="1.5"/><circle cx="8" cy="2" r="1.5"/><circle cx="14" cy="2" r="1.5"/></svg></span>')}<div class="mc-tot"><small>최근 12개월</small><b>총 12시간 04분</b></div>
+   <div class="mc-chw"><svg class="mc-ch" viewBox="0 0 300 150" preserveAspectRatio="none" role="img" aria-label="최근 12개월 학습 시간 영역 차트, 12월 11일부터 12일 사이에 가장 많이 학습했어요">${[0, 30, 60, 90, 120, 150].map(y => `<line x1="0" y1="${y}" x2="300" y2="${y}"/>`).join('')}<polygon points="${pts[0][0].toFixed(1)},150 ${pl} ${pts[pts.length - 1][0].toFixed(1)},150"/><polyline points="${pl}"/></svg><div class="mc-xl" aria-hidden="true">${[['12/10', .2], ['12/11', .4], ['12/12', .62], ['12/13', .84]].map(([l, t]) => `<span style="left:${t * 100}%">${l}</span>`).join('')}</div></div></section>
+  <div class="mcmid"><section class="mcc mcms" aria-label="활동미션"><div class="mc-h"><h2>다음 레벨까지 계속해보아요!${ico('right', 's12')}</h2></div>
+    <div class="mcms-b"><div class="mcms-av"><img src="assets/hu-avatar.webp" alt=""><span class="mcms-rf" role="img" aria-label="캐릭터 바꾸기"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 0-15.5-6.2L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 15.5 6.2L21 16"/><path d="M21 21v-5h-5"/></svg></span></div>
+     <div class="mcms-r"><div class="mcms-lv"><span class="mcms-nm">몰입형 학습자</span><span class="mcms-bd">Lv.4</span></div><div class="mcms-xp"><span class="mcms-x1"><b>1,240</b> XP</span><span class="mcms-x2"><b>1,500</b> XP</span></div><div class="mcms-tr" role="progressbar" aria-valuemin="0" aria-valuemax="1500" aria-valuenow="1240" aria-label="다음 레벨까지 경험치"><i style="width:83%"></i></div><p class="mcms-nx">다음 레벨까지 <b>260</b> XP 남았어요!</p></div></div></section>
+   <section class="mcc" aria-label="나의 학습 일정"><div class="mc-h"><h2>2026년 10월</h2></div><div class="mc-wk">${days.map(([d, w]) => `<div class="${d === 15 ? 'on' : ''}"><small>${w}</small><b>${d}</b></div>`).join('')}</div>
+    <ul class="mc-ev"><li><span class="bd brand">학습시작</span>일잘러의 경영노트 - 비즈니스 협상전략 A to Z</li><li><span class="bd">학습종료</span>감정노동자의 자존감을 높이는 행복 CS스킬</li></ul></section></div>
+  <section class="mcc mcai" aria-label="AI 큐레이션"><div class="mc-h"><h2>${ico('sparkle')}AI 큐레이션${ico('right', 's12')}</h2></div><p class="mc-sub"><span class="bd brand">AI Personal Choice</span>최근 학습 이력을 바탕으로 관심사에 맞는 과정을 골라줘요</p>
+   <ul class="mc-list">${['HLAP20397', 'HLSP88145', 'HLAP00114', 'HLSP67988'].map(cd => mini(cd, '<span class="muted">72,000원</span>')).join('')}</ul></section>
+  <section class="mcc" aria-label="내 채널 소식">${hd('내 채널 소식')}<ul class="mc-ch2">${ch.map(([a, b, d]) => `<li><span class="mc-av"></span><div><small>${a}</small><b>${b}</b><span class="muted">${d}</span></div><button type="button" class="btn outline xs" data-fid="mc-chb-${ch.findIndex(x => x[1] === b)}">채널 바로가기</button></li>`).join('')}</ul></section>
+  <section class="mcc" aria-label="스크랩">${hd('스크랩')}${seg('스크랩 437', '컬렉션 6')}<ul class="mc-list">${['HLSP77592', 'HLAP22059', 'HLSP67988'].map(cd => mini(cd, '<span class="muted">과정</span>')).join('')}</ul></section>
+  <section class="mcc" aria-label="관심과정">${hd('관심과정')}${seg('관심과정 612', '컬렉션 3')}<ul class="mc-list">${['HLSP91792', 'HLAP09371', 'HLSP88145'].map(cd => mini(cd, '<span class="muted">4시간 · 20학점</span>')).join('')}</ul></section>
+  </div></div>`;
+}
 function pLearning() {
   const rows = S.ltab === 'done' ? [['HLSP91792','수료','2026.10.01 ~ 2026.11.15', 100],['HLSP65305','수료','2026.09.01 ~ 2026.10.15', 100]] : [['HLSP88953','학습 중','2026.11.20 ~ 2027.01.20', 40]];
   return `<div class="lpage"><div class="ptitle"><h1>학습상세</h1></div>
@@ -1462,22 +1667,24 @@ function renderModal() {
    ===================================================================== */
 const firstMine = () => [...assignedMap().keys(), ...ownList()][0] || 's20';
 const STEPS = [
- { f: 1, t: '회사 스킬 정의 탭 열기', d: '회사가 쓰는 스킬과 스킬 정의를 등록하는 탭이에요. 등록한 스킬이 목록에 보여요.', run: () => { coInit(); S.co.st = 'idle'; S.etab = 'co'; S.coN = ''; S.coD = ''; nav('edms-list', { force: true }); } },
- { f: 1, t: '스킬명·스킬 정의 입력', d: '스킬명과 스킬 정의를 입력하고 [스킬 추가]를 누르면 목록에 행이 추가돼요.', run: () => { coInit(); S.co.st = 'idle'; S.etab = 'co'; S.coN = '데이터 기반 의사결정'; S.coD = '데이터를 근거로 판단하고 실행 방향을 정하는 역량'; nav('edms-list', { force: true }); } },
- { f: 1, t: 'AI 학습 및 매칭', d: '[AI 학습 및 매칭]을 누르면 AI가 회사 스킬 정의를 학습해 콘텐츠를 매칭하고 학습이력을 개인별로 연결해요.', run: () => { coInit(); S.etab = 'co'; S.co.st = 'idle'; nav('edms-list', { force: true }); setTimeout(() => { const b = document.querySelector('[data-act="coRun"]'); if (b) b.click(); }, 80); } },
- { f: 1, t: '매칭 결과 확인', d: '등록 스킬 수, 매칭된 콘텐츠 수, 학습이력 연결 인원을 요약으로 보여 주고, 스킬별 결과를 표로 확인해요.', run: () => { coInit(); S.etab = 'co'; S.co.st = 'done'; nav('edms-list', { force: true }); } },
- { f: 1, t: '러닝메이커로 만들기', d: '매칭된 콘텐츠가 없는 스킬 행에는 [러닝메이커로 만들기]가 나와요. 필요한 콘텐츠를 직접 만들 수 있어요.', run: () => { coInit(); S.etab = 'co'; S.co.st = 'done'; nav('edms-list', { force: true }); setTimeout(() => focusFid('co-lm-4'), 80); } },
+ { f: 1, t: '우리 회사 스킬 열기', d: '회사 노드를 가운데에 두고 등록한 회사 스킬이 주변에 보여요. 오른쪽 대시보드에서는 등록 스킬, 매칭된 콘텐츠, 학습이력 연결, 매칭 콘텐츠 없는 스킬 현황을 볼 수 있어요.', run: () => { coInit(); S.co.rows = S.co.rows.filter(x => x.n !== 'HRD 컨설팅'); S.co.newId = null; S.co.ai = null; S.co.addC = false; S.etab = 'co'; S.co.sel = 'co'; S.co.add = null; S.coN = ''; S.coD = ''; nav('edms-list', { force: true }); } },
+ { f: 1, t: '스킬 추가 열고 입력', d: '「등록 스킬」 줄의 [스킬 추가]를 누르면 오른쪽에 입력 영역이 열려요. 스킬명에 「HRD 컨설팅」, 스킬 정의에 해당 역량을 입력해요.', run: () => { coInit(); S.co.rows = S.co.rows.filter(x => x.n !== 'HRD 컨설팅'); S.co.newId = null; S.co.ai = null; S.co.addC = false; S.etab = 'co'; S.co.sel = 'add'; S.co.add = coAddNew(); S.coN = 'HRD 컨설팅'; S.coD = '고객사의 교육 니즈를 진단하고 역량 모델을 바탕으로 맞춤 교육 로드맵을 설계·제안하는 역량'; nav('edms-list', { force: true }); } },
+ { f: 1, t: '추천 대상 AI 매칭', d: '「추천 대상」의 [AI로 매칭]을 누르면 잠시 후 대상 조직과 대상자가 추천돼요. 모두 선택된 상태로 나오고 체크박스로 바꿀 수 있어요. [직접 선택]으로 조직·대상자를 직접 고를 수도 있어요.', run: () => { coInit(); S.co.rows = S.co.rows.filter(x => x.n !== 'HRD 컨설팅'); S.co.newId = null; S.co.ai = null; S.co.addC = false; S.etab = 'co'; S.co.sel = 'add'; S.co.add = coAddNew(); S.coN = 'HRD 컨설팅'; S.coD = '고객사의 교육 니즈를 진단하고 역량 모델을 바탕으로 맞춤 교육 로드맵을 설계·제안하는 역량'; nav('edms-list', { force: true }); setTimeout(() => { const b = document.querySelector('[data-act="coTAi"]'); if (b) b.click(); }, 80); } },
+ { f: 1, t: '콘텐츠 AI 매칭', d: '「콘텐츠」의 [AI로 매칭]을 누르면 스킬에 맞는 콘텐츠가 제목, 유형, 매칭률과 함께 추천돼요. [직접 선택]으로 콘텐츠를 직접 고르거나 [러닝메이커로 만들기]로 새로 만들 수도 있어요.', run: () => { coInit(); S.co.rows = S.co.rows.filter(x => x.n !== 'HRD 컨설팅'); S.co.newId = null; S.co.ai = null; S.co.addC = false; S.etab = 'co'; S.co.sel = 'add'; S.co.add = coAddNew(); S.coN = 'HRD 컨설팅'; S.coD = '고객사의 교육 니즈를 진단하고 역량 모델을 바탕으로 맞춤 교육 로드맵을 설계·제안하는 역량'; coRun('t', true); nav('edms-list', { force: true }); setTimeout(() => { const b = document.querySelector('[data-act="coCAi"]'); if (b) b.click(); }, 80); } },
+ { f: 1, t: '스킬 추가 확정', d: '아래 [스킬 추가]를 누르면 선택한 대상자 수에 맞는 크기의 새 노드가 맵에 나타나고 선택돼요. [취소]를 누르면 입력을 닫아요.', run: () => { coInit(); S.co.rows = S.co.rows.filter(x => x.n !== 'HRD 컨설팅'); S.co.newId = null; S.co.ai = null; S.co.addC = false; S.etab = 'co'; S.co.sel = 'add'; S.co.add = coAddNew(); S.coN = 'HRD 컨설팅'; S.coD = '고객사의 교육 니즈를 진단하고 역량 모델을 바탕으로 맞춤 교육 로드맵을 설계·제안하는 역량'; coRun('t', true); coRun('c', true); nav('edms-list', { force: true }); setTimeout(() => { const b = document.querySelector('[data-act="coAdd"]'); if (b) b.click(); }, 80); } },
  { f: 2, t: '대상별 추천 스킬 설정 목록', d: '교육담당자가 조직·개인별로 학습자에게 추천해 둔 스킬 목록이에요. 우측 상단 [스킬 설정 등록]을 누르면 추천 스킬을 등록하는 화면으로 이동해요.', run: () => { S.etab = 'list'; nav('edms-list', { force: true }); } },
  { f: 3, t: '대상 선택(1단계)', d: '추천 대상을 조직 또는 개인으로 선택해요. [다음]을 눌러 추천할 스킬을 선택해요.', run: () => openForm(null, { demo: true }) },
  { f: 3, t: '스킬 선택(2단계) · 노드 클릭 → 선택하기', d: '지도에서 노드를 누르면 오른쪽에 노드 상세가 열려요. [선택하기]를 누르면 추천 항목에 추가돼요(다시 누르면 해제).', run: () => { openForm(null, { demo: true }); S.fstep = 2; S.gxw = null; S.gsel = null; render(); } },
  { f: 3, t: '개인 대상 선택', d: '개인을 대상으로 선택한 경우예요. 오른쪽에는 대상 정보가 나오고, 지도의 콘텐츠 노드를 누르면 콘텐츠 정보로 바뀌어요. [선택하기]를 누르면 추천 항목에 추가돼요.', run: () => { openForm(null, { demo: 'person' }); S.fstep = 2; S.gxw = null; S.gsel = null; render(); } },
- { f: 3, t: '최종 적용 → 목록에 행 추가', d: '왼쪽 단계 카드나 패널 하단 [최종 적용] 어느 쪽이든 같은 동작이에요. 토스트가 뜨고 목록 맨 위에 방금 추천한 행이 생겨요.', run: () => { if (!S.form || !S.form.targets.length) openForm(null, { demo: true }); if (!itemsOf(S.form).length) toggleItem(S.form, S.form.type === 'person' ? 'k3' : 'xs52'); saveForm(); } },
- { f: 4, t: '스킬 갤럭시 열기', d: '학습자를 가운데에 두고 목표 커리어, 관심 커리어, 스킬, 콘텐츠가 주변에 보여요. 오른쪽 학습자 정보에는 교육담당자가 추천한 스킬이 나오고, [관심 커리어 추가] 버튼으로 관심 커리어를 직접 추가할 수 있어요.', run: () => { S.gxTarget = null; GXS.frame = null; S.from = 'my-skills'; nav('galaxy', { force: true, keepFrom: true }); } },
- { f: 4, t: '콘텐츠 노드 선택', d: '지도의 콘텐츠 노드를 누르면 오른쪽 패널이 해당 콘텐츠 정보로 바뀌고, 위의 [콘텐츠에서 보기]로 콘텐츠 탐색에 이어져요.', run: () => { if (S.view !== 'galaxy') { S.gxTarget = null; nav('galaxy', { force: true, keepFrom: true }); } } },
- { f: 5, t: '콘텐츠 탐색 · 상세 패널', d: '갤럭시에서 [콘텐츠에서 보기]를 누르면 콘텐츠 탐색 목록과 해당 콘텐츠의 상세 패널이 열려요.', run: () => fromGalaxyContent('[ChatGPT] 콘텐츠 생성을 위한 프롬프트') },
- { f: 5, t: '갤럭시에서 보기', d: '상세 패널 위의 [갤럭시에서 보기]를 누르면 다시 스킬 갤럭시로 돌아가요.', run: () => { if (!(S.view === 'contents' && S.panel) && S.view !== 'content-detail') fromGalaxyContent('[ChatGPT] 콘텐츠 생성을 위한 프롬프트'); setTimeout(() => focusFid('pn-gx'), 60); } }
+ { f: 3, t: '최종 적용', d: '왼쪽 단계 카드나 패널 하단 [최종 적용] 어느 쪽이든 같은 동작이에요. 누르면 설정이 저장되고 목록으로 돌아가요.', run: () => { if (!S.form || !S.form.targets.length) openForm(null, { demo: true }); if (!itemsOf(S.form).length) toggleItem(S.form, S.form.type === 'person' ? 'k3' : 'xs52'); S.fstep = 2; render(); } },
+ { f: 2, done: true, t: '최종 적용 후 목록', d: '최종 적용하면 토스트가 뜨고, 목록 맨 위에 방금 추천한 행이 생겨요.', run: () => { if (S.view === 'edms-form' && S.form) { if (!S.form.targets.length) openForm(null, { demo: true }); if (!itemsOf(S.form).length) toggleItem(S.form, S.form.type === 'person' ? 'k3' : 'xs52'); saveForm(); } else { S.etab = 'list'; nav('edms-list', { force: true }); } } },
+ { f: 4, t: '나의 스킬 갤럭시', d: 'my Canvas 의 나의 스킬 갤럭시 컴포넌트 또는 skill galaxy 메뉴를 통해 스킬 갤럭시로 이동해요', run: () => { nav('mycanvas', { force: true }); setTimeout(() => focusFid('mc-sg'), 80); } },
+ { f: 5, t: '스킬 갤럭시 열기', d: '학습자를 중심으로 커리어·스킬·콘텐츠가 주변에 보여요. 오른쪽에서 학습 정보를 확인하고 [관심 커리어 추가]로 관심 커리어를 추가할 수 있어요.', run: () => { S.gxTarget = null; GXS.frame = null; S.from = 'my-skills'; nav('galaxy', { force: true, keepFrom: true }); } },
+ { f: 5, t: '콘텐츠 노드 선택', d: '지도의 콘텐츠 노드를 누르면 오른쪽 패널이 해당 콘텐츠 정보로 바뀌고, 위의 [콘텐츠에서 보기]로 콘텐츠 탐색에 이어져요.', run: () => { if (S.view !== 'galaxy') { S.gxTarget = null; nav('galaxy', { force: true, keepFrom: true }); } } },
+ { f: 6, t: '콘텐츠 탐색 · 상세 패널', d: '갤럭시에서 [콘텐츠에서 보기]를 누르면 콘텐츠 탐색 목록과 해당 콘텐츠의 상세 패널이 열려요.', run: () => fromGalaxyContent('[ChatGPT] 콘텐츠 생성을 위한 프롬프트') },
+ { f: 6, t: '갤럭시에서 보기', d: '상세 패널 위의 [갤럭시에서 보기]를 누르면 다시 스킬 갤럭시로 돌아가요.', run: () => { if (!(S.view === 'contents' && S.panel) && S.view !== 'content-detail') fromGalaxyContent('[ChatGPT] 콘텐츠 생성을 위한 프롬프트'); setTimeout(() => focusFid('pn-gx'), 60); } }
 ];
-const FLOWN = { 1: 'EDMS 회사 스킬 정의', 2: 'EDMS 대상별 추천 스킬 설정 목록', 3: 'EDMS 추천 스킬 설정 등록', 4: '연수원 스킬 갤럭시', 5: '연수원 콘텐츠 탐색' }, CIRC = ['1.','2.','3.','4.','5.'];
+const FLOWN = { 1: 'EDMS 우리 회사 스킬', 2: 'EDMS 대상별 추천 스킬 설정 목록', 3: 'EDMS 추천 스킬 설정 등록', 4: '연수원 마이캔버스', 5: '연수원 스킬 갤럭시', 6: '연수원 콘텐츠 탐색' }, CIRC = ['1.','2.','3.','4.','5.','6.'];
 const ASSUME = [
  '[정책 미정] 스킬 마스터 구조: HU 갤럭시 스킬 노드 24개(s1~s24)를 스킬 목록으로 가정. 예시로 받은 ‘데이터 분석·광고 운영’ 등은 갤럭시에 없어 갤럭시 노드 이름으로 대체',
  '[정책 미정] 교육담당자 스킬 지정: 조직(회사/부서) 또는 개인 단위, 메뉴는 부가서비스 바로 위 대메뉴 ‘스킬 갤럭시 설정’(신규 메뉴)으로 가정. 조직 설정 화면 구성은 EDMS 현행 목록+상세 폼 패턴을 따름',
@@ -1498,6 +1705,10 @@ const ASSUME = [
  '[확인 필요] 삭제·이탈 확인 모달, 등록 폼은 Figma 확정 디자인 없음(EDMS 제한 대상 모달 스타일과 목록+상세 폼 패턴을 참고)'
 ];
 function hlp() {
+  const vf = { mycanvas: 4, galaxy: 5, contents: 6, 'content-detail': 6, 'edms-form': 3, 'edms-list': S.etab === 'list' ? 2 : 1 }[S.view];   // 사이드바·타이틀·노드로 화면이 바뀌면 도우미 흐름도 그 화면의 흐름으로 따라간다
+  const dIdx = STEPS.findIndex(x => x.done);
+  if (S.view === 'edms-list') { if (S.fApplied && vf === 2) S.step = dIdx; S.fApplied = false; }   // 최종 적용으로 목록에 돌아오면 흐름 2 완료 단계, 이탈·취소는 첫 단계
+  if (vf && STEPS[S.step].f !== vf) S.step = STEPS.findIndex(x => x.f === vf);
   const el = $('#helper'), cur = STEPS[S.step], fl = cur.f, nf = Object.keys(FLOWN).length;
   const idx = STEPS.slice(0, S.step + 1).filter(s => s.f === fl).length, tot = STEPS.filter(s => s.f === fl).length;
   const tr = GXS.tier === 'api' ? 'API 연결(양방향)' : GXS.tier === 'hash' ? '주소(hash) 연결만' : '갤럭시 미연결(아직 안 열음)';
@@ -1539,8 +1750,18 @@ document.addEventListener('click', e => {
     case 'eNav': if (d.k === 'addon') { S.addonOpen = !S.addonOpen; render(); } else if (d.k === 'skill') { if (S.view !== 'edms-list') { S.etab = 'co'; nav('edms-list'); } } else if (d.k === 'studio') toast('LABS Studio는 외부 링크예요(시연 범위 밖)', 'info'); else nav('edms-other', { label: d.lbl, key: d.k }); break;
     case 'eSub': if (d.k === 'skill') { S.etab = 'co'; nav('edms-list'); } else if (d.k === 'guide') toast('이용가이드는 외부 링크예요(시연 범위 밖)', 'info'); else nav('edms-other', { label: d.lbl, key: d.k }); break;
     case 'coTab': S.etab = d.k; render(); focusFid('e-tab-' + d.k); break;
-    case 'coAdd': { const n = S.coN.trim(), df = S.coD.trim(); if (!n) { focusFid('co-n'); break; } if (!df) { focusFid('co-d'); break; } const h = hsh(n); S.co.rows.push({ id: Date.now(), n, d: df, m: h % 5, p: 3 + h % 9 }); S.coN = ''; S.coD = ''; if (S.co.st === 'done') S.co.st = 'idle'; render(); focusFid('co-n'); break; }
-    case 'coRun': S.co.st = 'running'; S.co.msg = 'AI가 회사 스킬 정의를 학습하고 있어요'; render(); setTimeout(() => { if (S.co.st === 'running') { S.co.msg = '콘텐츠를 매칭하고 학습이력을 연결하고 있어요'; if (S.view === 'edms-list') render(); } }, 1100); setTimeout(() => { S.co.st = 'done'; if (S.view === 'edms-list') render(); }, 2300); break;
+    case 'coOpenAdd': S.co.sel = 'add'; S.co.add = coAddNew(); render(); focusFid('co-n'); break;
+    case 'coTAi': case 'coCAi': { const a = S.co.add; if (a && (a.tst === 'matching' || a.cst === 'matching')) break; if (!S.coN.trim()) { focusFid('co-n'); break; } coRun(d.act === 'coTAi' ? 't' : 'c'); render(); focusFid(d.act === 'coTAi' ? 'co-tai' : 'co-cai'); break; }
+    case 'coTMan': { const a = S.co.add; if (!a) break; a.tst = 'manual'; a.orgs = Object.keys(DEPT_NAME).map(k => ({ id: k, name: coDept(k), sel: false })); a.ppl = [...PEOPLE, ...HRD_PPL].map(x => ({ id: x.id, name: x.name, org: x.org, sel: false })); render(); focusFid('co-tman'); break; }
+    case 'coCMan': { const a = S.co.add; if (!a) break; a.cst = 'manual'; a.cts = [...CM.values()].map(k => ({ id: k.cd, cd: k.cd, t: k.name, ty: k.type, sc: '직접', sel: false })); render(); focusFid('co-cman'); break; }
+    case 'coAdd': { const a = S.co.add || coAddNew(); if (a.tst === 'matching' || a.cst === 'matching') break; const n = S.coN.trim(), df = S.coD.trim(); if (!n) { focusFid('co-n'); break; } if (!df) { focusFid('co-d'); break; } const id = Date.now(); S.co.rows.push({ id, n, d: df, p: 3 + hsh(n) % 9, orgs: a.orgs.filter(x => x.sel).map(x => x.id), ppl: a.ppl.filter(x => x.sel).map(x => x.id), cts: a.cts.filter(x => x.sel).map(x => x.cd ? { cd: x.cd, sc: x.sc } : { t: x.t, ty: x.ty, img: x.img, sc: x.sc }) }); S.coN = ''; S.coD = ''; S.co.newId = id; S.co.sel = id; S.co.add = null; render(); focusFid('gm-' + id); break; }
+    case 'coSel': { const a = S.co.add; if (!a) break; const x = (d.k === 'o' ? a.orgs : d.k === 'p' ? a.ppl : a.cts).find(y => String(y.id) === d.id); if (x) x.sel = !x.sel; render(); focusFid('co-m-' + d.k + d.id); break; }
+    case 'coAddC': S.co.addC = true; render(); focusFid('co-csel'); break;
+    case 'coAddCNo': S.co.addC = false; render(); focusFid('co-addc'); break;
+    case 'coAddCOk': { const w = S.co.rows.find(x => x.id === S.co.sel), sel = $('#co-csel'), cd = S.coCsel || (sel && sel.value); if (w && cd && !w.cts.some(y => y.cd === cd)) w.cts.push({ cd, sc: '직접', isNew: true }); S.coCsel = ''; S.co.addC = false; render(); focusFid('co-addc'); break; }
+    case 'coAiC': case 'coAiP': { const w = S.co.rows.find(x => x.id === S.co.sel); if (!w || S.co.ai) break; const k = d.act === 'coAiC' ? 'aic' : 'aip'; S.co.ai = { id: w.id, k }; w.cts.forEach(x => { delete x.isNew; }); render(); setTimeout(() => { if (k === 'aic') { const have = new Set(w.cts.map(x => x.cd)), add = [...CM.keys()].filter(x => !have.has(x)).slice(0, 2); add.forEach((cd, j) => w.cts.push({ cd, sc: 84 - j * 6, isNew: true })); } else { const have = new Set(w.ppl), add = coPool(w.ppl.length + 3, 5 + w.id).filter(x => !have.has(x)).slice(0, 3); w.ppl.push(...add); } S.co.ai = null; if (S.view === 'edms-list' && S.etab === 'co') { render(); focusFid('co-' + k); } }, 1000); break; }
+    case 'coMno': S.co.add = null; S.co.sel = 'co'; render(); focusFid('co-open'); break;
+    case 'gmSel': S.co.sel = d.id === 'co' ? 'co' : +d.id; S.co.newId = null; render(); focusFid('gm-' + d.id); break;
     case 'eToSkill': S.etab = 'co'; nav('edms-list'); break;
     case 'eAdd': S.step = STEPS.findIndex(x => x.f === 3); openForm(null); hlp(); break;
     case 'eEdit': openForm(id); break;
@@ -1581,7 +1802,7 @@ document.addEventListener('click', e => {
     case 'modalDim': if (e.target === a) closeModal(); break;
     case 'modalCancel': closeModal(); break;
     case 'leaveGo': { const n = S.modal.next; S.modal = null; $('#modalRoot').innerHTML = ''; if (n.run) n.run(); else nav(n.view, { ...n, force: true }); break; }
-    case 'lMain': if (d.k === 'contents') nav('contents'); else if (d.k === 'my') nav('learning'); else if (d.k === 'sg') nav('galaxy'); else nav('lrn-other', { label: d.k === 'home' ? 'Home' : 'Connect', key: d.k }); break;
+    case 'lMain': if (d.k === 'contents') nav('contents'); else if (d.k === 'my') nav('mycanvas'); else if (d.k === 'sg') nav('galaxy'); else nav('lrn-other', { label: d.k === 'home' ? 'Home' : 'Connect', key: d.k }); break;
     case 'lSub': if (d.k === 'learn') nav('learning'); else if (d.k === 'myskill') nav('my-skills'); else if (d.k === 'galaxy') { S.from = 'my-skills'; nav('galaxy', { keepFrom: true }); } else nav('lrn-other', { label: d.lbl, key: 'my:' + d.k }); break;
     case 'lNav': nav(d.v, { label: d.lbl, key: d.k }); break;
     case 'toggleLnb': if (tier() === 'xs') S.drawer = !S.drawer; else S.railUser = !railOn(); render(); focusFid('g-toggle'); break;
@@ -1598,6 +1819,8 @@ document.addEventListener('click', e => {
     case 'fSkillOff': S.fskill = null; render(); focusFid('fc-mine'); break;
     case 'dtab': S.dtab = d.t; render(); break;
     case 'ltab': S.ltab = d.t; render(); break;
+    case 'mcTab': S.mcTab = d.t; render(); focusFid('mc-t-' + d.t); break;
+    case 'mcNode': S.gxTarget = d.id === 'me' ? null : d.id; S.from = 'mycanvas'; nav('galaxy', { keepFrom: true }); break;
     case 'toGalaxy': toGalaxy(d.sk); break;
     case 'toGx': S.from = S.view; nav('galaxy', { force: true }); break;
     case 'gxStart': gxStartSkill(d.sk); break;
@@ -1607,8 +1830,8 @@ document.addEventListener('click', e => {
     case 'gxFs': { const w = $('#gxw'); if (!document.fullscreenElement) { GXV.fs = true; if (w.requestFullscreen) w.requestFullscreen().catch(() => {}); } else { GXV.fs = false; document.exitFullscreen().catch(() => {}); } gxSyncBtns(); break; }
     case 'hpToggle': S.helperOpen = !S.helperOpen; hlp(); focusFid('hp-toggle'); break;
     case 'hpFlow': runStep(STEPS.findIndex(s => s.f === +d.f)); break;
-    case 'hpFPrev': { const f = STEPS[S.step].f; if (f > 1) runStep(STEPS.findIndex(x => x.f === f - 1)); break; }
-    case 'hpFNext': { const f = STEPS[S.step].f; if (f < Object.keys(FLOWN).length) runStep(STEPS.findIndex(x => x.f === f + 1)); break; }
+    case 'hpFPrev': { const c = STEPS[S.step], f = c.f, dI = STEPS.findIndex(x => x.done); if (c.done) runStep(dI - 1); else if (f === 4) runStep(dI); else if (f > 1) runStep(STEPS.findIndex(x => x.f === f - 1)); break; }
+    case 'hpFNext': { const c = STEPS[S.step], f = c.f, dI = STEPS.findIndex(x => x.done); if (c.done) runStep(STEPS.findIndex(x => x.f === 4)); else if (f === 3) runStep(dI); else if (f < Object.keys(FLOWN).length) runStep(STEPS.findIndex(x => x.f === f + 1)); break; }
     case 'hpPrev': runStep(S.step - 1); break;
     case 'hpNext': runStep(S.step + 1); break;
     case 'reset': resetAll(); break;
@@ -1630,6 +1853,7 @@ document.addEventListener('input', e => {
   if (k === 'eq') S.eq = v;
   else if (k === 'coN') S.coN = v;
   else if (k === 'coD') S.coD = v;
+  else if (k === 'coCsel') S.coCsel = v;
   else if (k === 'fpq') { S.fpq = v; const r = $('#f-pres'); r.style.display = v.trim() ? '' : 'none'; r.innerHTML = pRes(); }
   else if (k === 'fsq') { S.fsq = v; const r = $('#f-sres'); r.style.display = v.trim() ? '' : 'none'; r.innerHTML = sRes(); mgQ(v); }
   else if (k === 'ownq') { S.ownQ = v; const r = $('#own-res'); r.style.display = v.trim() ? '' : 'none'; r.innerHTML = ownRes(); t.setAttribute('aria-expanded', !!v.trim()); }

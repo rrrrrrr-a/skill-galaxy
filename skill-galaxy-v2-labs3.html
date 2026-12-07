@@ -652,6 +652,34 @@ html.v2.dark .g-back{color:var(--text-3)}
 .lab.ha,.lab:has(.ach){display:block;-webkit-line-clamp:unset;max-width:150px}
 .lab .nm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:keep-all}
 #tidyBtn{display:none !important}.lab .nm{display:block}.lab .ach{display:block;margin-top:1px;font-size:10.5px;line-height:1.3;color:var(--text-2)}
+.p-top.mep{flex:1 1 auto;min-height:0;overflow-y:auto}
+.gr-sum{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}.gr-sum>div{background:var(--surface-2);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:3px;min-width:0}.gr-sum small{font-size:12.5px;color:var(--text-3)}.gr-sum b{font-size:17px}.gr-sum span{font-size:12.5px;color:var(--text-2)}.gr-user{display:flex;align-items:center;gap:12px;background:var(--surface-2);border-radius:12px;padding:12px 14px}.gr-user .mc-av{width:44px;height:44px}.gr-user .mc-name b{font-size:15px}.gr-plus{font-style:normal;font-size:12.5px;color:var(--accent);background:var(--surface-3);border-radius:10px;padding:1px 7px;vertical-align:middle}
+.gr-h{font-size:16px !important;color:var(--text) !important;font-weight:700 !important}.gr-desc{margin:0 0 10px;font-size:12.5px;color:var(--text-3)}
+.gr-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gr-card{background:var(--surface-2);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}.gr-card>b,.gr-top b{font-size:14px}.gr-sk{font-size:13px;color:var(--text-2)}
+.gr-bar{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px;font-size:12.5px;color:var(--text-2)}.gr-bar em{font-style:normal;color:var(--text)}.tr{display:block;height:8px;border-radius:4px;background:var(--surface-3);overflow:hidden}.tr .f{display:block;height:100%;border-radius:4px}.f.me{background:var(--accent)}.f.av{background:var(--text-3)}
+.gr-leg{display:flex;gap:14px;font-size:12.5px;color:var(--text-2)}.gr-leg span{display:inline-flex;align-items:center;gap:5px}.gr-leg .f{display:inline-block;width:10px;height:10px;border-radius:50%}
+.gr-sub{font-size:13px;margin-top:4px}.gr-pts{display:flex;justify-content:space-between;font-size:12.5px;color:var(--text-2)}.gr-gap{margin:0;font-size:12.5px;color:var(--text-2)}
+.gr-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.gr-tog{display:inline-flex;background:var(--surface-3);border-radius:10px;padding:2px}.gr-tog button{border:0;background:none;color:var(--text-2);font:inherit;font-size:12.5px;padding:5px 10px;border-radius:8px;cursor:pointer}.gr-tog button[aria-pressed="true"]{background:var(--surface);color:var(--text)}
+.gr-ai{margin:0;font-size:13px;line-height:1.5}.gr-empty{margin:0;font-size:12.5px;color:var(--text-3)}
+.gr-fold{display:flex;align-items:center;justify-content:space-between;width:100%;background:none;border:0;color:var(--text);font:inherit;padding:0 0 6px;cursor:pointer}.gr-fold b{font-size:16px}.gr-chev{display:inline-flex;transform:rotate(90deg);transition:transform .2s}.gr-chev.open{transform:rotate(-90deg)}
+.gr-insbox{background:var(--surface-2);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}.gr-guide,.gr-load{margin:0;font-size:13px;color:var(--text-2)}.gr-ins{margin:0;padding-left:18px;font-size:13px;line-height:1.6;display:flex;flex-direction:column;gap:4px}
+@media (max-width:760px){.gr-sum{grid-template-columns:1fr 1fr}.gr-grid,.gi-cards,.gi-two{grid-template-columns:1fr !important}}
+:root{--hds-error:#fa2e43;--hds-primary:#0066ff;--hds-violet:#6541f2;--hds-success:#00bf40}   /* HDS 토큰 값(color/role/error · brand/primary · violet-700 · icon/success): 의미색 */
+.gr-insbox.done{background:none;padding:0;align-items:stretch}
+.gi-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.gi-card{background:var(--surface-2);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px;min-width:0}.gi-card b{font-size:15px}.gi-card p{margin:0;font-size:12.5px;color:var(--text-3);line-height:1.5}
+.gi-tag{align-self:flex-start;font-size:12px;border-radius:10px;padding:2px 8px}.gi-tag.err,.gi-bx.err{color:var(--hds-error);background:color-mix(in srgb,var(--hds-error) 14%,transparent)}.gi-tag.pri,.gi-bx.pri{color:var(--hds-violet);background:color-mix(in srgb,var(--hds-violet) 14%,transparent)}.gi-tag.ok,.gi-bx.ok{color:var(--hds-success);background:color-mix(in srgb,var(--hds-success) 14%,transparent)}
+.gi-bx{border-radius:10px;padding:10px 12px;font-size:12.5px;font-weight:700}.gi-bx.err{border:1px solid color-mix(in srgb,var(--hds-error) 40%,transparent)}.gi-bx.pri{border:1px solid color-mix(in srgb,var(--hds-violet) 40%,transparent)}.gi-bx.ok{border:1px solid color-mix(in srgb,var(--hds-success) 40%,transparent)}
+.gi-chips{display:flex;flex-wrap:wrap;gap:6px}.gi-chip{background:var(--surface-3);color:var(--text-2);border-radius:12px;padding:3px 9px;font-size:12px}
+.gi-two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gi-pn{background:var(--surface-2);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}.gi-ph{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.gi-ph h5{margin:0;font-size:14px}
+.gi-cm{margin:0;background:var(--surface);border-radius:10px;padding:10px 12px;font-size:12.5px;line-height:1.55;color:var(--text-2)}.gi-cm b{color:var(--skill);margin-right:4px;display:inline-flex;align-items:center;gap:3px}.gi-sp{flex:none}
+.gi-row{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px}.gi-row>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.gi-row b{font-size:13px}.gi-row small{font-size:12px;color:var(--text-3);line-height:1.45}.gi-ic{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;flex:none}.gi-ic svg{width:18px;height:18px}.gi-ic.ok{color:var(--hds-success);background:color-mix(in srgb,var(--hds-success) 16%,transparent)}.gi-ic.sk{color:var(--skill);background:color-mix(in srgb,var(--skill) 16%,transparent)}.gi-ar{color:var(--text-3);display:inline-flex}
+.gi-re{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line-2);background:none;color:var(--text);font:inherit;font-size:12.5px;border-radius:14px;padding:5px 11px;cursor:pointer}.gi-re:hover{background:var(--surface-3)}
+:root{--hds-violet-200:#f3f0fe;--hds-violet-600:#8467f5;--hds-violet-700:#6541f2;--hds-purple-200:#fbf2ff;--hds-purple-800:#a247cc}   /* HDS 토큰 값(violet-200·600·700, purple-200·800): AI 버튼(.btn-ai) 계열 */
+.btn-ai,.gi-tag,.gi-bx{--ai1:color-mix(in srgb,var(--hds-violet-700) 38%,transparent);--ai2:color-mix(in srgb,var(--hds-purple-800) 38%,transparent)}
+.btn-ai{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--hds-violet-600);background:linear-gradient(to right,var(--ai1),var(--ai2));color:var(--hds-violet-200);font:inherit;font-size:14px;font-weight:600;border-radius:999px;padding:9px 20px;cursor:pointer}
+.gi-tag,.gi-tag.err,.gi-tag.pri,.gi-tag.ok,.gi-bx,.gi-bx.err,.gi-bx.pri,.gi-bx.ok{color:var(--hds-violet-200);background:linear-gradient(to right,var(--ai1),var(--ai2));border:1px solid var(--hds-violet-600)}
+.gi-chip{background:color-mix(in srgb,var(--hds-violet-700) 22%,transparent);color:var(--hds-violet-200)}
+.gi-ic.ok,.gi-ic.sk{color:var(--hds-violet-600);background:color-mix(in srgb,var(--hds-violet-700) 22%,transparent)}.gi-cm b{color:var(--hds-violet-600)}
 .mp-head{display:flex;gap:14px;align-items:center}
 .mp-head .mc-av{width:64px;height:64px}
 .mp-sec{margin-top:22px}
@@ -1240,13 +1268,42 @@ function achOf(id){
   return ME.prog[id]?`수료 ${ME.prog[id]}%`:'수강 전';
 }
 function toHost(act,n){try{parent.postMessage({type:'labs3-gx',act,id:n.id,name:n.name},'*')}catch(e){}}
+const GR={open:true,tog:'hist',ai:'idle',sw:'good'};   // 성장 분석 영역 상태(시연용 더미: 이든 예시값)
+const GRDATA={skill:'data analysis',me:63,avg:95,pt:129,avgPt:195,own:821,peer:26};
+function growHtml(g){
+  const d=GRDATA,gap=d.avgPt-d.pt,pct=Math.round(d.pt/d.avgPt*100);
+  const hist=`<p class="gr-empty">아직 ${d.skill} 학습 이력이 없습니다. 연관 콘텐츠를 학습하면 여기에 쌓입니다.</p>`;
+  const next=`<div class="mc-chips ro">${RECS().map(n=>`<span class="mc-chip skill">${ICON.skill}${esc(n.name)}</span>`).join('')}</div>`;
+  const SP='<svg class="gi-sp" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 16l.7 1.8L21.5 18.5l-1.8.7L19 21l-.7-1.8-1.8-.7 1.8-.7z"/></svg>';
+  const CH=a=>a.map(x=>`<span class="gi-chip">${x}</span>`).join('');
+  const card=(k,tag,ti,de,bx,ch)=>`<div class="gi-card"><span class="gi-tag ${k}">${tag}</span><b>${ti}</b><p>${de}</p><div class="gi-bx ${k}">${bx}</div><div class="gi-chips">${CH(ch)}</div></div>`;
+  const good='최근 활동 1건(스킬담기 1·학습 0·관심 커리어 0·팔로우 0)에서 꾸준한 성장 신호가 확인됩니다. 보유 스킬 1개 중 0개가 직무 평균 이상이며, 누적 129pt를 쌓았습니다.',bad='보완 1순위는 data analysis. 직무 평균까지 66pt로, 조금만 더 학습하면 평균을 넘어섭니다.';
+  const ins=GR.ai==='done'?`<div class="gi-cards">${card('err','학습 효율 분석','보유 스킬 1개 등록 완료','스킬을 담은 뒤 연관 콘텐츠를 학습하면 1건당 +15pt가 누적됩니다.','보유 스킬 1개',['data analysis','보유 1개','+15pt/건','콘텐츠 학습','탐색 단계'])}${card('pri','성장 트렌드','data analysis, 평균까지 66pt 남음','data analysis이(가) 직무 평균에 가장 근접했습니다. 연관 콘텐츠 학습으로 평균을 넘어설 차례입니다.','data analysis 129pt vs 평균 195pt',['평균 이상 0개','data analysis','상위 100%','시너지 확장','강점 심화'])}${card('ok','성장 경로 예측','보완 시 상위 1% 달성 가능','현재 직무 역량 순위 상위 100%입니다. data analysis을(를) 보완하면 상위 1% 달성 가능성이 커집니다.','상위 100% → 1%',['data analysis 보완','상위 1% 목표','현재 상위 100%','평균 미만 1개','로드맵'])}</div>
+   <div class="gi-two"><section class="gi-pn"><div class="gi-ph"><h5>가장 빠르게 끌어올릴 구간은 data analysis 입니다</h5><div class="gr-tog" role="group" aria-label="강점 보완점"><button type="button" id="giGood" aria-pressed="${GR.sw==='good'}">강점</button><button type="button" id="giBad" aria-pressed="${GR.sw==='bad'}">보완점</button></div></div><p class="gi-cm"><b>${SP}AI 코멘트</b> ${GR.sw==='good'?good:bad}</p><div class="gi-row"><span class="gi-ic ok">${ICON.skill}</span><div><b>누적 성장량</b><small>보유 스킬 전체에서 129pt를 쌓았습니다. 학습 1건당 15pt씩, 활동이 그대로 역량 수치로 환산돼 남습니다.</small></div><span class="gi-ar">${ICON.chev}</span></div></section>
+   <section class="gi-pn"><div class="gi-ph"><h5>지금 하면 좋은 것</h5><button type="button" class="gi-re" id="giRe">${SP}다시 생성</button></div><p class="gi-cm"><b>${SP}AI 코멘트</b> 강점은 더 뾰족하게, 약점은 평균까지. 아래 추천 콘텐츠부터 시작해 볼까요?</p><div class="gi-row"><span class="gi-ic sk">${ICON.skill}</span><div><b>data analysis</b><small>담아둔 스킬입니다. 연관 콘텐츠 학습으로 포인트를 올릴 차례입니다.</small></div><span class="gi-ar">${ICON.chev}</span></div></section></div>`:GR.ai==='loading'?`<p class="gr-load" role="status">학습 데이터를 분석하고 있어요…</p>`:`<p class="gr-guide">최근 학습 데이터를 분석해 ${ME.name}님 맞춤 인사이트와 추천을 생성합니다.</p><button type="button" class="btn-ai" id="grAi">${SP}AI 성장 인사이트 받기</button>`;
+  return `<section class="mp-sec"><h4 class="gr-h">나의 스킬 성장 분석</h4><p class="gr-desc">스파이더 차트에서 스킬을 선택하면 스킬 갭·AI 인사이트·학습 히스토리·추천이 그 스킬 기준으로 함께 바뀝니다.</p>
+   <div class="gr-grid"><div class="gr-card"><b>보유 스킬 비교</b><div class="gr-sk">${d.skill}</div>
+     <div class="gr-bar"><span>나의 역량</span><i class="tr"><i class="f me" style="width:${d.me}%"></i></i><em>${d.me}</em></div><div class="gr-bar"><span>직무 평균</span><i class="tr"><i class="f av" style="width:${d.avg}%"></i></i><em>${d.avg}</em></div>
+     <div class="gr-leg"><span><i class="f me"></i>나의 역량</span><span><i class="f av"></i>직무 평균</span></div>
+</div>
+    <div class="gr-card"><div class="gr-top"><b>${d.skill}</b><div class="gr-tog" role="group" aria-label="스킬 상세 보기"><button type="button" id="grTH" aria-pressed="${GR.tog==='hist'}">스킬 학습 이력</button><button type="button" id="grTN" aria-pressed="${GR.tog==='next'}">다음 성장 제안</button></div></div>
+     <p class="gr-ai">데이터 분석 능력이 뛰어나므로 관련 프로젝트를 맡아 경험을 쌓아야 합니다.</p>
+     <div class="gr-bar"><span>보유 ${d.own}명</span><i class="tr"><i class="f me" style="width:100%"></i></i></div><div class="gr-bar"><span>직무 학습자 평균 ${d.peer}명 보유</span><i class="tr"><i class="f av" style="width:${Math.max(3,Math.round(d.peer/d.own*100))}%"></i></i></div>
+     ${GR.tog==='hist'?hist:next}</div></div></section>
+   <section class="mp-sec"><button type="button" class="gr-fold" id="grFold" aria-expanded="${GR.open}" aria-controls="grIns"><b>AI 성장 인사이트</b><span class="gr-chev${GR.open?' open':''}">${ICON.chev}</span></button><p class="gr-desc">최근 학습 패턴과 스킬 성장 데이터를 종합해 성장 경로와 다음 행동을 제안합니다.</p><div id="grIns" class="gr-insbox${GR.ai==='done'?' done':''}"${GR.open?'':' hidden'}>${ins}</div></section>`;
+}
 function renderMePanel(){
+  $('ptop').classList.remove('ctp');$('ptop').classList.add('mep');
   const g=byId.get(ME.goal),chip=id=>{const n=byId.get(id);return `<span class="mc-chip ${n.d}">${ICON[n.d]}${esc(n.name)}</span>`};
-  $('ptop').innerHTML=`<div class="mp-head"><span class="mc-av" style="background-image:url(${avatarSrc()})"></span><div class="mc-name"><b>${ME.name}</b></div></div>
+  $('ptop').innerHTML=`<div class="gr-user"><span class="mc-av" style="background-image:url(${avatarSrc()})"></span><div class="mc-name"><b>${ME.name} | 마케팅팀</b><span>마케터</span></div></div><div class="gr-sum"><div><small>누적 스킬 포인트</small><b>129pt</b></div><div><small>학습 콘텐츠</small><b>6개</b></div><div><small>보유스킬</small><b>${ME.own.length}개 <em class="gr-plus">+1</em></b></div><div><small>직무역량순위</small><b>77%</b><span>상위 랭킹</span></div></div>
    <section class="mp-sec"><h4>목표 커리어</h4><div class="mp-goal">${ICON.career}<b>${esc(g.name)}</b><span class="mp-ach">${esc(achOf(g.id))}</span></div></section>
    <section class="mp-sec"><div class="mp-h"><h4>관심 커리어</h4><button type="button" class="mp-add" id="addInt">+ 관심 커리어 추가</button></div><div class="mc-chips ro" id="intChips">${ME.interest.map(chip).join('')}</div><div class="mp-pick" id="intPick" hidden></div></section>
    <section class="mp-sec"><h4>마이 스킬 <span>${ME.own.length}</span></h4><div class="mc-chips ro">${ME.own.map(chip).join('')}</div></section>
-   <section class="mp-sec"><h4>추천 스킬 <span>${RECS().length}</span></h4><div class="mc-chips ro">${RECS().map(n=>chip(n.id)).join('')}</div></section>`;
+   <section class="mp-sec"><h4>추천 스킬 <span>${RECS().length}</span></h4><div class="mc-chips ro">${RECS().map(n=>chip(n.id)).join('')}</div></section>${growHtml(g)}`;
+  $('grTH').onclick=()=>{GR.tog='hist';renderMePanel()};$('grTN').onclick=()=>{GR.tog='next';renderMePanel()};
+  $('grFold').onclick=()=>{GR.open=!GR.open;renderMePanel();$('grFold').focus()};
+  if($('giGood')){$('giGood').onclick=()=>{GR.sw='good';renderMePanel()};$('giBad').onclick=()=>{GR.sw='bad';renderMePanel()};$('giRe').onclick=()=>{GR.ai='loading';renderMePanel();setTimeout(()=>{GR.ai='done';if(S.center==='me')renderMePanel()},1200)}}
+  if($('grAi'))$('grAi').onclick=()=>{GR.ai='loading';renderMePanel();setTimeout(()=>{GR.ai='done';if(S.center==='me')renderMePanel()},1200)};
   $('addInt').onclick=()=>{const bx=$('intPick');if(!bx.hidden){bx.hidden=true;return}
     const cand=NODES.filter(n=>n.d==='career'&&n.id!==ME.goal&&!ME.interest.includes(n.id)).slice(0,8);
     bx.innerHTML=cand.map(n=>`<button type="button" class="mc-chip career" data-id="${n.id}">${ICON.career}${esc(n.name)}</button>`).join('');bx.hidden=false;
@@ -1266,7 +1323,7 @@ function ctPanel(n){
   $('fromBtn').onclick=()=>toHost('content',n);$('ctaBtn').onclick=()=>toHost('content',n);
 }
 function renderPanel(){
-  $('ptop').classList.remove('ctp');
+  $('ptop').classList.remove('ctp');$('ptop').classList.remove('mep');
   renderMeCard();
   if(S.center==='me'){renderMePanel();return}
   const n=byId.get(S.center);
