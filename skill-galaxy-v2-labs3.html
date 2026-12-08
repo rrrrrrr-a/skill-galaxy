@@ -314,6 +314,7 @@ svg{display:block}
 .p-name{flex:1;min-width:0}
 .p-name h2{margin:0;font-size:19px;line-height:1.35;letter-spacing:-.01em;word-break:keep-all}
 .p-name .sub{font-size:13px;color:var(--text-2);margin-top:3px}
+.sk-desc{margin:12px 0 0;font-size:13px;line-height:1.55;color:var(--text-2);word-break:keep-all}
 .heart{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--surface-2);display:grid;place-items:center;cursor:pointer;flex:none;color:var(--text-2)}
 .heart[aria-pressed="true"]{color:#F0506E;border-color:rgba(240,80,110,.4)}
 .heart[aria-pressed="true"] svg path{fill:currentColor}
@@ -1334,6 +1335,7 @@ function renderPanel(){
   if(n.d==='content')stats=[['연관 스킬',cnt('skill')+'개'],['연관 커리어',cnt('career')+'개']];
   const sub=n.d==='skill'?n.en:n.d==='content'?`${n.min}분 분량`:`${cnt('content')}개 콘텐츠와 연결돼 있어요`;
   const hearted=S.hearts.has(n.id);
+  const SKD={s14:'ChatGPT 활용은 AI 활용 영역의 스킬이에요. 업무에서 쓰면 초안 작성이 빨라지고, 반복 업무를 줄이기 쉬워져요.',xs57:'생성형 AI 업무 활용은 AI 활용 영역의 스킬이에요. 업무에서 쓰면 자료 정리가 빨라지고, 결과물을 다듬기 쉬워져요.'};   // 스킬 설명(2문장): 「{스킬}은 {영역} 영역의 스킬이에요. 업무에서 쓰면 ~」 — 지금은 두 스킬만
   if(n.d==='content'){ctPanel(n)}else{
   $('ptop').innerHTML=`
     <div class="p-head">
@@ -1341,6 +1343,7 @@ function renderPanel(){
       <div class="p-name"><h2>${esc(n.name)}</h2><div class="sub">${esc(sub)}</div></div>
       ${n.d==='skill'?`<button class="heart" id="heartBtn" aria-pressed="${hearted}" aria-label="관심 스킬">${ICON.heart}</button>`:''}
     </div>
+    ${n.d==='skill'&&SKD[n.id]?`<p class="sk-desc">${esc(SKD[n.id])}</p>`:''}
     <dl class="stats">${stats.map(s=>`<div class="stat"><dt>${s[0]}</dt><dd>${s[1]}</dd></div>`).join('')}</dl>
     <button class="btn primary cta" id="ctaBtn">${CTA[n.d]}</button>`;
   $('ctaBtn').onclick=()=>action(CTA[n.d]);}
