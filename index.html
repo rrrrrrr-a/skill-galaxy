@@ -799,7 +799,7 @@ const COURSES = [
 ].map(([cd, name, cat2, cat3, k, tags, type]) => ({ cd, name, cat2, cat3, k, tags, type: type || 'online', img: IMG(cd) }));
 const CM = new Map(COURSES.map(c => [c.cd, c]));
 /* 갤럭시 콘텐츠 노드 이름 → 과정코드 (js_app.js GX_NEAR.content 그대로) */
-const KMAP = { 'Chat GPT는 우리의 미래를 어떻게 바꿀까?':'HLSP77592','[트렌드] AI 글로벌 콘텐츠 혁신':'HLAP22059','AI를 활용한 마케팅 실행 전략':'HLAP20397','콘텐츠 비즈니스와 생성형 AI':'HLSP88145','[ChatGPT] 콘텐츠 생성을 위한 프롬프트':'HLSP91792','생성형 AI 업무 활용 한 번에 정리':'HLSP91588','실시간 정보 수집 및 관리 시스템':'HLAP09371','‘미장센’이 아니라 ‘날것’을 기록하라':'HLSP67988','[텍스트+이미지] SNS 콘텐츠 제작':'HLAP00114','ChatGPT의 기본 개념 및 핵심 스킬':'HLSP91588','Generative AI가 만드는 마케팅 대전환':'HLAP12799','기사 한 줄로 독자를 붙잡는 리드 쓰기':'HLSP88032','탐사보도는 어떻게 시작되는가':'HLAP05017','숫자로 말하는 기사, 데이터 저널리즘 입문':'HLSP88953','카메라 앞에서 전달력 높이기':'HLSP58803','보도자료, 기자가 읽게 쓰는 법':'HLSP48568','숏폼 영상 편집 실무':'HLAP21005','브랜드 스토리텔링의 기술':'HLSP69677','팩트체크 실전, 가짜뉴스 가려내기':'HLSP59277','인터뷰 질문 설계법':'HLSP85294','검색에 걸리는 글쓰기':'HLAP00052' };
+const KMAP = { 'Chat GPT는 우리의 미래를 어떻게 바꿀까?':'HLSP77592','[트렌드] AI 글로벌 콘텐츠 혁신':'HLAP22059','AI를 활용한 마케팅 실행 전략':'HLAP20397','콘텐츠 비즈니스와 생성형 AI':'HLSP88145','[ChatGPT] 콘텐츠 생성을 위한 프롬프트':'HLSP91792','생성형 AI 업무 활용 한 번에 정리':'HLSP91588','사례로 배우는 콘텐츠 기획':'HLSP88145','실시간 정보 수집 및 관리 시스템':'HLAP09371','‘미장센’이 아니라 ‘날것’을 기록하라':'HLSP67988','[텍스트+이미지] SNS 콘텐츠 제작':'HLAP00114','ChatGPT의 기본 개념 및 핵심 스킬':'HLSP91588','Generative AI가 만드는 마케팅 대전환':'HLAP12799','기사 한 줄로 독자를 붙잡는 리드 쓰기':'HLSP88032','탐사보도는 어떻게 시작되는가':'HLAP05017','숫자로 말하는 기사, 데이터 저널리즘 입문':'HLSP88953','카메라 앞에서 전달력 높이기':'HLSP58803','보도자료, 기자가 읽게 쓰는 법':'HLSP48568','숏폼 영상 편집 실무':'HLAP21005','브랜드 스토리텔링의 기술':'HLSP69677','팩트체크 실전, 가짜뉴스 가려내기':'HLSP59277','인터뷰 질문 설계법':'HLSP85294','검색에 걸리는 글쓰기':'HLAP00052' };
 const TYPE_LBL = { online: '온라인', hybrid: '하이브리드', offline: '오프라인' };
 /* 상세 스킬 규칙(정책): 등록 1개 이상일 때만 노출, 연관도(태그 겹침 → 인기) 높은 순 최대 5개, 오프라인은 노출 안 함 */
 const skReg = c => rankSk(c.tags);
@@ -929,8 +929,8 @@ function gxStartSkill(id) {   // HU gxBegin: 그 노드 하나를 가운데에 �
   gxStat();
 }
 /* 시연 흐름 6: 갤럭시(iframe) 안 노드를 말풍선(세 갈래)까지 실제로 눌러 펼친다. 같은 출처(API 연결)일 때만 갤럭시 화면의 DOM을 눌러 주고, 주소(hash) 연결만 될 때는 해당 노드로 이동만 한다. 갤럭시 파일은 건드리지 않는다. */
-const GXC = '생성형 AI 업무 활용 한 번에 정리';
-const GXACT = [{ id: 's14', dom: 'skill' }, { id: 'xs57', dom: 'content' }, { id: 'xk142', dom: null }];   // 갤럭시 데이터 id: 김휴넷 → ChatGPT 활용(s14)의 스킬 → 생성형 AI 업무 활용(xs57)의 콘텐츠 → 콘텐츠 노드(xk142)
+const GXC = '사례로 배우는 콘텐츠 기획';
+const GXACT = [{ id: 'c3', dom: 'skill' }, { id: 's12', dom: 'content' }, { id: 'xk206', dom: null }];   // 갤럭시 데이터 id: 김휴넷 → 콘텐츠 마케터(c3)의 스킬 → 디지털 콘텐츠 제작(s12)의 콘텐츠 → 콘텐츠 노드 사례로 배우는 콘텐츠 기획(xk206)
 const GXF = { n: 0, fr: null, tok: 0 };   // 이 흐름이 지금 갤럭시 화면에서 몇 번째 동작까지 마쳤는지
 function gxClick(id) { const d = gxDoc(), e = d && d.querySelector('.node[data-id="' + id + '"]'); if (!e) return false; e.dispatchEvent(new MouseEvent('click', { bubbles: true })); return true; }
 function gxPickDom(dom) { const d = gxDoc(), e = d && d.querySelector('#picker .pk[data-d="' + dom + '"]'); if (!e || e.classList.contains('off')) return false; e.dispatchEvent(new MouseEvent('click', { bubbles: true })); return true; }
@@ -945,7 +945,7 @@ function gxFlowTo(k, done) {   // 흐름 6의 k번째 동작(1~3)까지 마친 �
     if (!ok) { if (++tries > 60) { if (GXS.frame && GXS.loaded) { try { GXS.frame.src = GX_URL + '#' + GXACT[k - 1].id; } catch (e) {} } if (done) done(); return; } setTimeout(step, 150); return; }
     const a = GXACT[GXF.n];
     if (!gxClick(a.id)) { if (++tries > 60) return; setTimeout(step, 150); return; }
-    setTimeout(() => { if (tok !== GXF.tok) return; if (a.dom) gxPickDom(a.dom); GXF.n++; setTimeout(step, a.dom ? 1900 : 250); }, 450);
+    let pt = 0; const pick = () => { if (tok !== GXF.tok) return; if (a.dom && !gxPickDom(a.dom) && ++pt < 25) { if (pt % 6 === 0) gxClick(a.id); setTimeout(pick, 200); return; } GXF.n++; setTimeout(step, a.dom ? 1900 : 250); }; setTimeout(pick, 450);   // 말풍선이 아직 안 떴으면 잠시 더 기다렸다 누른다
   };
   setTimeout(step, cont ? 0 : 500);
 }
@@ -1732,9 +1732,9 @@ const STEPS = [
  { f: 3, done: true, t: '최종 적용 후 목록', d: '최종 적용하면 토스트가 뜨고, 목록 맨 위에 방금 추천한 행이 생겨요.', run: () => { if (S.view === 'edms-form' && S.form) { if (!S.form.targets.length) openForm(null, { demo: true }); if (!itemsOf(S.form).length) toggleItem(S.form, S.form.type === 'person' ? 'k3' : 'xs52'); saveForm(); } else { S.etab = 'list'; nav('edms-list', { force: true }); } } },
  { f: 5, t: '나의 스킬 갤럭시', d: 'my Canvas 의 나의 스킬 갤럭시 컴포넌트 또는 skill galaxy 메뉴를 통해 스킬 갤럭시로 이동해요', run: () => { nav('mycanvas', { force: true }); setTimeout(() => focusFid('mc-sg'), 80); } },
  { f: 6, t: '스킬 갤럭시 열기', d: '학습자를 중심으로 커리어·스킬·콘텐츠가 주변에 보여요. 오른쪽에서 학습 정보를 확인하고 [관심 커리어 추가]로 관심 커리어를 추가할 수 있어요.', run: () => { GXF.tok++; S.gxTarget = null; GXS.frame = null; S.from = 'my-skills'; nav('galaxy', { force: true, keepFrom: true }); GXF.n = 0; GXF.fr = GXS.frame; } },
- { f: 6, t: '내 스킬 펼치기', d: '내가 가진 「ChatGPT 활용」 스킬 노드를 누르고 [스킬] 말풍선을 고르면, 이어지는 스킬 노드가 바깥으로 펼쳐져요.', run: () => gxFlowTo(1) },
- { f: 6, t: '연결 스킬의 콘텐츠 펼치기', d: '펼쳐진 스킬 중 「생성형 AI 업무 활용」을 누르고 [콘텐츠] 말풍선을 고르면, 이 스킬에 연결된 콘텐츠 노드가 펼쳐져요.', run: () => gxFlowTo(2) },
- { f: 6, t: '콘텐츠 노드 선택', d: '「생성형 AI 업무 활용 한 번에 정리」 콘텐츠 노드를 누르면 오른쪽 패널이 해당 콘텐츠 정보로 바뀌고, 위의 [콘텐츠에서 보기]로 콘텐츠 탐색에 이어져요.', run: () => gxFlowTo(3) },
+ { f: 6, t: '연결 스킬 펼치기', d: '목표 커리어인 「콘텐츠 마케터」 노드를 누르고 [스킬] 말풍선을 고르면, 이 커리어에 연결된 스킬 노드가 바깥으로 펼쳐져요.', run: () => gxFlowTo(1) },
+ { f: 6, t: '연결 스킬의 콘텐츠 펼치기', d: '펼쳐진 스킬 중 「디지털 콘텐츠 제작」을 누르고 [콘텐츠] 말풍선을 고르면, 이 스킬에 연결된 콘텐츠 노드가 펼쳐져요.', run: () => gxFlowTo(2) },
+ { f: 6, t: '콘텐츠 노드 선택', d: '「사례로 배우는 콘텐츠 기획」 콘텐츠 노드를 누르면 오른쪽 패널이 해당 콘텐츠 정보로 바뀌고, 위의 [콘텐츠에서 보기]로 콘텐츠 탐색에 이어져요.', run: () => gxFlowTo(3) },
  { f: 7, t: '콘텐츠 탐색 · 상세 패널', d: '갤럭시에서 [콘텐츠에서 보기]를 누르면 콘텐츠 탐색 목록과 해당 콘텐츠의 상세 패널이 열려요.', run: () => { if (GXF.n >= 3 && GXF.fr && GXF.fr === GXS.frame) fromGalaxyContent(GXC); else gxFlowTo(3, () => fromGalaxyContent(GXC)); } },
  { f: 7, t: '갤럭시에서 보기', d: '상세 패널 위의 [갤럭시에서 보기]를 누르면 다시 스킬 갤럭시로 돌아가요. 앞에서 펼친 노드와 선택한 콘텐츠가 그대로 남아 있어요.', run: () => { const go = () => { if (!(S.view === 'contents' && S.panel) && S.view !== 'content-detail') fromGalaxyContent(GXC); setTimeout(() => focusFid('pn-gx'), 60); }; if (GXF.n >= 3 && GXF.fr && GXF.fr === GXS.frame) go(); else gxFlowTo(3, go); } }
 ];
